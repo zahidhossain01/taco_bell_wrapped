@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Taco Bell Orders</title>
+  <style>
+    body { font-family: sans-serif; max-width: 800px; margin: 20px auto; padding: 0 10px; }
+    .order { border: 1px solid #999; padding: 8px; margin-bottom: 10px; }
+    table { border-collapse: collapse; }
+    td, th { border: 1px solid #ccc; padding: 2px 8px; text-align: left; }
+  </style>
+</head>
+<body>
+  <h1>Taco Bell Orders</h1>
+  <p id="status">Loading...</p>
+
+  <h2>Statistics</h2>
+  <div id="stats"></div>
+
+  <h2>Orders</h2>
+  <div id="orders"></div>
+
+  <script>
+    // Data: 2026_orders_normalized.json  (schema: schema/normalized.schema.json)
+    // Fields used:
+    //   orders[].orderId, orderTime (ISO with tz offset)
+    //   orders[].total.cents
+    //   orders[].store.storeNumber, store.address.{address1,city,state}
+    //   orders[].loyalty.{earned,burned}   (loyalty may be null)
+    //   orders[].lineItems[]:
+    //     type "product": name, quantity, product.name
+    //     type "bundle":  name, quantity, choices[].name
+    // Note: fetch() needs a web server:  python -m http.server 8000
+
+    function money(cents) {
+      return "$" + (cents / 100).toFixed(2);
+    }
+
+    function isSauce(name) {
+      return name.includes("Sauce Packet");
+    }
+
+    // add count to a { name: count } object
+    function add(counts, name, n) {
+      counts[name] = (counts[name] || 0) + n;
+    }
+
+    // render { name: count } as a table, sorted by count (high to low)
+    function countTable(counts, header) {
+      var rows = Object.entries(counts).sort(function (a, b) { return b[1] - a[1]; });
+      var html = "<table><tr><th>" + header + "</th><th>Count</th></tr>";
+      rows.forEach(function (r) {
+        html += "<tr><td>" + r[0] + "</td><td>" + r[1] + "</td></tr>";
+      });
+      return html + "</table>";
+    }
+
+    function storeText(s) {
+      return "#" + s.storeNumber + ", " + s.address.address1 + ", " + s.address.city + ", " + s.address.state;
+    }
+
+    function showOrders(orders) {
+      var html = "";
+      orders.forEach(function (o) {
+        html += '<div class="order">';
+        html += "<b>" + new Date(o.orderTime).toLocaleString() + "</b> - " + money(o.total.cents);
+        html += "<br>Store: " + storeText(o.store);
+        html += "<ul>";
+        o.lineItems.forEach(function (li) {
+          html += "<li>" + li.quantity + " x " + li.name;
+          if (li.type === "bundle") {
+            html += "<ul>";
+            li.choices.forEach(function (c) { html += "<li>" + c.name + "</li>"; });
+            html += "</ul>";
+          }
+          html += "</li>";
+        });
+        html += "</ul></div>";
+      });
+      document.getElementById("orders").innerHTML = html;
+    }
+
+    function showStats(orders) {
+      var items = {};    // non-sauce items by product name
+      var sauces = {};   // sauce packets by product name
+      var bundles = {};  // bundle names
+      var stores = {};   // storeNumber -> { text, count }
+      var totalCents = 0, earned = 0, burned = 0;
+
+      function countItem(name, n) {
+        add(isSauce(name) ? sauces : items, name, n);
+      }
+
+      orders.forEach(function (o) {
+        totalCents += o.total.cents;
+        if (o.loyalty) {
+          earned += o.loyalty.earned;
+          burned += o.loyalty.burned;
+        }
+
+        var key = o.store.storeNumber;
+        if (!stores[key]) stores[key] = { text: storeText(o.store), count: 0 };
+        stores[key].count += 1;
+
+        o.lineItems.forEach(function (li) {
+          if (li.type === "product") {
+            countItem(li.product.name, li.quantity);
+          } else {
+            add(bundles, li.name, li.quantity);
+            li.choices.forEach(function (c) { countItem(c.name, li.quantity); });
+          }
+        });
+      });
+
+      var html = "<h3>Total spent</h3><p><b>" + money(totalCents) + "</b> across " + orders.length + " orders</p>";
+
+      html += "<h3>Items ordered</h3>" + countTable(items, "Item");
+      html += "<h3>Sauce packets</h3>" + countTable(sauces, "Sauce");
+      html += "<h3>Bundles</h3>" + countTable(bundles, "Bundle");
+
+      html += "<h3>Stores</h3><table><tr><th>Store</th><th>Orders</th></tr>";
+      Object.values(stores)
+        .sort(function (a, b) { return b.count - a.count; })
+        .forEach(function (s) {
+          html += "<tr><td>" + s.text + "</td><td>" + s.count + "</td></tr>";
+        });
+      html += "</table>";
+
+      html += "<h3>Loyalty points</h3><ul>";
+      html += "<li>Earned: " + earned + "</li>";
+      html += "<li>Burned: " + burned + "</li>";
+      html += "<li>Average earned per order: " + (earned / orders.length).toFixed(1) + "</li>";
+      html += "</ul>";
+
+      document.getElementById("stats").innerHTML = html;
+    }
+
+    fetch("2026_orders_normalized.json")
+      .then(function (resp) { return resp.json(); })
+      .then(function (data) {
+        var orders = data.orders;
+        // newest first
+        orders.sort(function (a, b) { return new Date(b.orderTime) - new Date(a.orderTime); });
+        document.getElementById("status").textContent = orders.length + " orders loaded";
+        showStats(orders);
+        showOrders(orders);
+      })
+      .catch(function (err) {
+        document.getElementById("status").textContent = "Failed to load data: " + err;
+      });
+  </script>
+</body>
+</html>
