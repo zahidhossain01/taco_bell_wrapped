@@ -17,17 +17,20 @@ def main():
             cookieJar = pickle.load(f)
             session.cookies.update(cookieJar)
             print(f'Loaded Cookies:\n{session.cookies.get_dict()}')
-    
-    # trigger_otp_resp = session.post(
-    #     'https://www.tacobell.com/api/userAuth/v1/idp/arrange-credentials',
-    #     json={"client_id":"tb_us_web","identifier":"zpangolin@outlook.com","metadata":{"source":"WEB"}}
-    # )
-    
-    # session.get('https://httpin.org/cookies/set?testCookie=testValue')
 
-    resp = session.get('https://httpbin.org/cookies')
-    print(f'{resp.status_code}')
-    print(f'{resp.content}')
+    # check if cookie is expired? not sure which though...
+    
+    r = session.get('https://www.tacobell.com/login/yum')
+    print(f'{r.status_code}')
+    print(f'{r.content}')
+
+    trigger_otp_resp = session.post(
+        'https://www.tacobell.com/api/userAuth/v1/idp/arrange-credentials',
+        json={"client_id":"tb_us_web","identifier":"zpangolin@outlook.com","metadata":{"source":"WEB"}}
+    )
+    
+    print(f'{trigger_otp_resp.status_code}')
+    print(f'{trigger_otp_resp.content}')
 
 
 
