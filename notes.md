@@ -99,4 +99,8 @@ hitting 403 unauthorized, even for the yum login form page
 
 try out Scrapling?
 
-to trust windows certs: pip install pip-system-certs
+tried some extra header stuff with curl_cffi, but am giving up for now
+
+---------------------------------------
+
+just captured the data from devtools myself, will focus on parsing it
