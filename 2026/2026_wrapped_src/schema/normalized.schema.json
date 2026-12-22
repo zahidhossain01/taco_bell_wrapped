@@ -1,0 +1,303 @@
+{
+  "$schema": "http://json-schema.org/schema#",
+  "type": "object",
+  "properties": {
+    "orders": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "orderId": {
+            "type": "string"
+          },
+          "orderNumber": {
+            "type": "string"
+          },
+          "inStoreOrderId": {
+            "type": "string"
+          },
+          "orderTime": {
+            "type": "string"
+          },
+          "orderTimeUtc": {
+            "type": "string"
+          },
+          "timezone": {
+            "type": "string"
+          },
+          "orderType": {
+            "type": "string"
+          },
+          "occasion": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "total": {
+            "type": "object",
+            "properties": {
+              "cents": {
+                "type": "integer"
+              },
+              "dollars": {
+                "type": "number"
+              },
+              "currencyCode": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "cents",
+              "currencyCode",
+              "dollars"
+            ]
+          },
+          "loyalty": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "burned": {
+                    "type": "integer"
+                  },
+                  "earned": {
+                    "type": "integer"
+                  },
+                  "earnedSources": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "title": {
+                          "type": "string"
+                        },
+                        "value": {
+                          "type": "string"
+                        },
+                        "rawValue": {
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "rawValue",
+                        "title",
+                        "value"
+                      ]
+                    }
+                  }
+                },
+                "required": [
+                  "burned",
+                  "earned",
+                  "earnedSources"
+                ]
+              }
+            ]
+          },
+          "store": {
+            "type": "object",
+            "properties": {
+              "storeNumber": {
+                "type": "string"
+              },
+              "timezone": {
+                "type": "string"
+              },
+              "autoCheckIn": {
+                "type": "boolean"
+              },
+              "address": {
+                "type": "object",
+                "properties": {
+                  "address1": {
+                    "type": "string"
+                  },
+                  "address2": {
+                    "type": "null"
+                  },
+                  "city": {
+                    "type": "string"
+                  },
+                  "countryCode": {
+                    "type": "string"
+                  },
+                  "phone": {
+                    "type": "string"
+                  },
+                  "postalCode": {
+                    "type": "string"
+                  },
+                  "state": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "address1",
+                  "address2",
+                  "city",
+                  "countryCode",
+                  "phone",
+                  "postalCode",
+                  "state"
+                ]
+              }
+            },
+            "required": [
+              "address",
+              "autoCheckIn",
+              "storeNumber",
+              "timezone"
+            ]
+          },
+          "lineItems": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string"
+                },
+                "lineItemId": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "quantity": {
+                  "type": "integer"
+                },
+                "bundleCode": {
+                  "type": "string"
+                },
+                "imageUrl": {
+                  "type": "string"
+                },
+                "choices": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "name": {
+                        "type": "string"
+                      },
+                      "productCode": {
+                        "type": "string"
+                      },
+                      "variantCode": {
+                        "type": "string"
+                      },
+                      "variantName": {
+                        "type": [
+                          "null",
+                          "string"
+                        ]
+                      },
+                      "imageUrl": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "imageUrl",
+                      "name",
+                      "productCode",
+                      "variantCode",
+                      "variantName"
+                    ]
+                  }
+                },
+                "product": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "productCode": {
+                      "type": "string"
+                    },
+                    "variantCode": {
+                      "type": "string"
+                    },
+                    "variantName": {
+                      "type": [
+                        "null",
+                        "string"
+                      ]
+                    },
+                    "imageUrl": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "imageUrl",
+                    "name",
+                    "productCode",
+                    "variantCode",
+                    "variantName"
+                  ]
+                }
+              },
+              "required": [
+                "lineItemId",
+                "name",
+                "quantity",
+                "type"
+              ]
+            }
+          },
+          "refunds": {
+            "type": "array"
+          },
+          "inAppResolution": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "submissionDate": {
+                    "type": "string"
+                  },
+                  "offerDate": {
+                    "type": [
+                      "null",
+                      "string"
+                    ]
+                  }
+                },
+                "required": [
+                  "offerDate",
+                  "submissionDate"
+                ]
+              }
+            ]
+          }
+        },
+        "required": [
+          "inAppResolution",
+          "inStoreOrderId",
+          "lineItems",
+          "loyalty",
+          "occasion",
+          "orderId",
+          "orderNumber",
+          "orderTime",
+          "orderTimeUtc",
+          "orderType",
+          "refunds",
+          "status",
+          "store",
+          "timezone",
+          "total"
+        ]
+      }
+    }
+  },
+  "required": [
+    "orders"
+  ]
+}

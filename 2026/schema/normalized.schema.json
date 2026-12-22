@@ -173,6 +173,9 @@
                 "bundleCode": {
                   "type": "string"
                 },
+                "imageUrl": {
+                  "type": "string"
+                },
                 "choices": {
                   "type": "array",
                   "items": {
@@ -192,9 +195,13 @@
                           "null",
                           "string"
                         ]
+                      },
+                      "imageUrl": {
+                        "type": "string"
                       }
                     },
                     "required": [
+                      "imageUrl",
                       "name",
                       "productCode",
                       "variantCode",
@@ -219,9 +226,13 @@
                         "null",
                         "string"
                       ]
+                    },
+                    "imageUrl": {
+                      "type": "string"
                     }
                   },
                   "required": [
+                    "imageUrl",
                     "name",
                     "productCode",
                     "variantCode",

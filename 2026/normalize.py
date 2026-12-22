@@ -14,8 +14,8 @@ What it does:
   - total: keeps cents as an int and adds a dollars float
   - keeps all store info (address, phone, timezone) untouched
   - keeps loyalty points, refunds and inAppResolution
-  - simplifies line items: bundles list their chosen products; image blocks
-    (urls/alt text) are dropped to keep the file small
+  - simplifies line items: bundles list their chosen products; only the main
+    image url is kept (as imageUrl), alt text and extra image blocks are dropped
 
 On Windows, zoneinfo needs the tzdata package:  pip install tzdata
 """
@@ -46,12 +46,22 @@ def to_local_iso(dt, tz):
     return dt.astimezone(tz).isoformat()
 
 
+def product_image_url(p: OrderConfiguredProduct):
+    """Product image url, falling back to the variant image, else None."""
+    if p.orderProduct.primaryImage and p.orderProduct.primaryImage.url:
+        return p.orderProduct.primaryImage.url
+    if p.orderVariant and p.orderVariant.primaryImage and p.orderVariant.primaryImage.url:
+        return p.orderVariant.primaryImage.url
+    return None
+
+
 def product_summary(p: OrderConfiguredProduct):
     return {
         "name": p.name,
         "productCode": p.orderProduct.productCode,
         "variantCode": p.orderVariant.variantCode if p.orderVariant else None,
         "variantName": (p.orderVariant.name or None) if p.orderVariant else None,
+        "imageUrl": product_image_url(p),
     }
 
 
@@ -72,6 +82,7 @@ def normalize_line_item(item):
             "name": item.name,
             "quantity": item.quantity,
             "bundleCode": bundle.orderBundle.bundleCode,
+            "imageUrl": bundle.orderBundle.primaryImage.url if bundle.orderBundle.primaryImage else None,
             "choices": [
                 product_summary(c.orderConfiguredProduct)
                 for c in bundle.orderConfiguredChoices

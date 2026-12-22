@@ -52,30 +52,35 @@
           "name": "Build Your Own Luxe Box",
           "quantity": 1,
           "bundleCode": "23551",
+          "imageUrl": "https://www.tacobell.com/images/23551_build_your_own_luxe_box_new_fresco_786x786.png",
           "choices": [
             {
               "name": "Cheese Quesadilla",
               "productCode": "22320",
               "variantCode": "22320",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22320_cheese_quesadilla_fresco_786x786.png"
             },
             {
               "name": "Soft Taco Supreme®",
               "productCode": "22111",
               "variantCode": "22111",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22111_soft_taco_supreme_fresco_786x786.png"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_fresco_786x786.png"
             },
             {
               "name": "MTN DEW® Baja Blast™ Zero Sugar",
               "productCode": "1110",
               "variantCode": "1109",
-              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar"
+              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+              "imageUrl": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_fresco_786x984.png"
             }
           ]
         },
@@ -88,7 +93,8 @@
             "name": "Hot Sauce Packet",
             "productCode": "22760",
             "variantCode": "22760",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22760_hot_sauce_packet_fresco_786x786.png"
           }
         },
         {
@@ -100,7 +106,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         },
         {
@@ -112,7 +119,8 @@
             "name": "Diablo Sauce Packet",
             "productCode": "22765",
             "variantCode": "22765",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22765_diablo_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -171,36 +179,42 @@
           "name": "Discovery Luxe Box™",
           "quantity": 1,
           "bundleCode": "28960",
+          "imageUrl": "https://www.tacobell.com/images/28960_discovery_luxe_box_fresco_786x786.png",
           "choices": [
             {
               "name": "Strawberry Horchata Refresca - Medium",
               "productCode": "2307",
               "variantCode": "2307",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/2307_strawberry_horchata_refresca_fresco_786x984.png"
             },
             {
               "name": "Birria Dipping Quesadilla",
               "productCode": "23930",
               "variantCode": "23930",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/23930_birria_dipping_quesadilla_fresco_786x786.png"
             },
             {
               "name": "Savory Beef Broth",
               "productCode": "5302",
               "variantCode": "5302",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/5302_savory_beef_broth_fresco_786x786.png"
             },
             {
               "name": "Chalupa Supreme",
               "productCode": "22850",
               "variantCode": "22850",
-              "variantName": "Chalupa Supreme - Seasoned Beef"
+              "variantName": "Chalupa Supreme - Seasoned Beef",
+              "imageUrl": "https://www.tacobell.com/images/22850_chalupa_supreme_fresco_786x786.png"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_fresco_786x786.png"
             }
           ]
         },
@@ -213,7 +227,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -275,7 +290,8 @@
             "name": "Veggie Mexican Pizza",
             "productCode": "23326",
             "variantCode": "23326",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/23326_veggie_mexican_pizza_fresco_786x786.png"
           }
         },
         {
@@ -284,30 +300,35 @@
           "name": "Build Your Own Luxe Box",
           "quantity": 1,
           "bundleCode": "23551",
+          "imageUrl": "https://www.tacobell.com/images/23551_build_your_own_luxe_box_new_fresco_786x786.png",
           "choices": [
             {
               "name": "Cheese Quesadilla",
               "productCode": "22320",
               "variantCode": "22320",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22320_cheese_quesadilla_fresco_786x786.png"
             },
             {
               "name": "Soft Taco Supreme®",
               "productCode": "22111",
               "variantCode": "22111",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22111_soft_taco_supreme_fresco_786x786.png"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_fresco_786x786.png"
             },
             {
               "name": "MTN DEW® Baja Blast™ Zero Sugar",
               "productCode": "1110",
               "variantCode": "1109",
-              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar"
+              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+              "imageUrl": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_fresco_786x984.png"
             }
           ]
         },
@@ -320,7 +341,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         },
         {
@@ -332,7 +354,8 @@
             "name": "Diablo Sauce Packet",
             "productCode": "22765",
             "variantCode": "22765",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22765_diablo_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -391,30 +414,35 @@
           "name": "Build Your Own Luxe Box",
           "quantity": 1,
           "bundleCode": "23551",
+          "imageUrl": "https://www.tacobell.com/images/23551_build_your_own_luxe_box_new_fresco_786x786.png",
           "choices": [
             {
               "name": "Cheese Quesadilla",
               "productCode": "22320",
               "variantCode": "22320",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22320_cheese_quesadilla_fresco_786x786.png"
             },
             {
               "name": "Bean Burrito",
               "productCode": "22200",
               "variantCode": "22200",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22200_bean_burrito_fresco_786x786.png"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_fresco_786x786.png"
             },
             {
               "name": "MTN DEW® Baja Blast™ Zero Sugar",
               "productCode": "1110",
               "variantCode": "1109",
-              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar"
+              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+              "imageUrl": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_fresco_786x984.png"
             }
           ]
         },
@@ -427,7 +455,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         },
         {
@@ -439,7 +468,8 @@
             "name": "Diablo Sauce Packet",
             "productCode": "22765",
             "variantCode": "22765",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22765_diablo_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -501,7 +531,8 @@
             "name": "Spicy Potato Soft Taco",
             "productCode": "22259",
             "variantCode": "22259",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22259_spicy_potato_soft_taco_fresco_786x786.png"
           }
         },
         {
@@ -510,30 +541,35 @@
           "name": "Build Your Own Luxe Box",
           "quantity": 1,
           "bundleCode": "23551",
+          "imageUrl": "https://www.tacobell.com/images/23551_build_your_own_luxe_box_new_fresco_786x786.png",
           "choices": [
             {
               "name": "Cheese Quesadilla",
               "productCode": "22320",
               "variantCode": "22320",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22320_cheese_quesadilla_fresco_786x786.png"
             },
             {
               "name": "Soft Taco Supreme®",
               "productCode": "22111",
               "variantCode": "22111",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22111_soft_taco_supreme_fresco_786x786.png"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_fresco_786x786.png"
             },
             {
               "name": "MTN DEW® Baja Blast™ Zero Sugar",
               "productCode": "1110",
               "variantCode": "1109",
-              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar"
+              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+              "imageUrl": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_fresco_786x984.png"
             }
           ]
         },
@@ -546,7 +582,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         },
         {
@@ -558,7 +595,8 @@
             "name": "Diablo Sauce Packet",
             "productCode": "22765",
             "variantCode": "22765",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22765_diablo_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -623,7 +661,8 @@
             "name": "Cheesy Bean and Rice Burrito",
             "productCode": "22283",
             "variantCode": "22283",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22283_cheesy_bean_and_rice_burrito_fresco_786x786.png"
           }
         },
         {
@@ -635,7 +674,8 @@
             "name": "Chalupa Supreme",
             "productCode": "22850",
             "variantCode": "22850",
-            "variantName": "Chalupa Supreme - Seasoned Beef"
+            "variantName": "Chalupa Supreme - Seasoned Beef",
+            "imageUrl": "https://www.tacobell.com/images/22850_chalupa_supreme_fresco_786x786.png"
           }
         },
         {
@@ -647,7 +687,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         },
         {
@@ -659,7 +700,8 @@
             "name": "Diablo Sauce Packet",
             "productCode": "22765",
             "variantCode": "22765",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22765_diablo_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -721,7 +763,8 @@
             "name": "Soft Taco",
             "productCode": "22110",
             "variantCode": "22110",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22110_soft_taco_fresco_786x786.png"
           }
         },
         {
@@ -733,7 +776,8 @@
             "name": "3 Cheese Chicken Flatbread Melt",
             "productCode": "23499",
             "variantCode": "23499",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/23499_new_3_cheese_chicken_flatbread_melt_fresco_786x786.png"
           }
         },
         {
@@ -745,7 +789,8 @@
             "name": "Chalupa Supreme",
             "productCode": "22850",
             "variantCode": "22850",
-            "variantName": "Chalupa Supreme - Seasoned Beef"
+            "variantName": "Chalupa Supreme - Seasoned Beef",
+            "imageUrl": "https://www.tacobell.com/images/22850_chalupa_supreme_fresco_786x786.png"
           }
         },
         {
@@ -754,18 +799,21 @@
           "name": "Large Nacho Fries",
           "quantity": 1,
           "bundleCode": "28183",
+          "imageUrl": "https://www.tacobell.com/images/28183_nacho_fries_large_fresco_786x786.png",
           "choices": [
             {
               "name": "Large Seasoned Fries",
               "productCode": "28184",
               "variantCode": "28184",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/28184_large_seasoned_fries_fresco_786x786.png"
             },
             {
               "name": "Nacho-Cheese Sauce",
               "productCode": "2784",
               "variantCode": "2784",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/2784_nacho_cheese_sauce_fresco_786x786.png"
             }
           ]
         },
@@ -778,7 +826,8 @@
             "name": "Cheesy Gordita Crunch",
             "productCode": "22813",
             "variantCode": "22813",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22813_cheesy_gordita_crunch_fresco_786x786.png"
           }
         },
         {
@@ -790,7 +839,8 @@
             "name": "Mexican Pizza",
             "productCode": "22303",
             "variantCode": "22303",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22303_mexican_pizza_fresco_786x786.png"
           }
         },
         {
@@ -802,7 +852,8 @@
             "name": "Chalupa Supreme",
             "productCode": "22850",
             "variantCode": "22850",
-            "variantName": "Chalupa Supreme - Seasoned Beef"
+            "variantName": "Chalupa Supreme - Seasoned Beef",
+            "imageUrl": "https://www.tacobell.com/images/22850_chalupa_supreme_fresco_786x786.png"
           }
         },
         {
@@ -814,7 +865,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         },
         {
@@ -826,7 +878,8 @@
             "name": "Diablo Sauce Packet",
             "productCode": "22765",
             "variantCode": "22765",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22765_diablo_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -888,7 +941,8 @@
             "name": "Spicy Potato Soft Taco",
             "productCode": "22259",
             "variantCode": "22259",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22259_spicy_potato_soft_taco_fresco_786x786.png"
           }
         },
         {
@@ -897,24 +951,28 @@
           "name": "Chicken Quesadilla Combo",
           "quantity": 1,
           "bundleCode": "22607",
+          "imageUrl": "https://www.tacobell.com/images/22607_chicken_quesadilla_combo_fresco_786x786.png",
           "choices": [
             {
               "name": "MTN DEW® Baja Blast™ Zero Sugar",
               "productCode": "1110",
               "variantCode": "1110",
-              "variantName": "Large MTN DEW® Baja Blast™ Zero Sugar"
+              "variantName": "Large MTN DEW® Baja Blast™ Zero Sugar",
+              "imageUrl": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_fresco_786x984.png"
             },
             {
               "name": "Chicken Quesadilla",
               "productCode": "22321",
               "variantCode": "22321",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22321_quesadilla_fresco_786x786.png"
             },
             {
               "name": "Soft Taco Supreme®",
               "productCode": "22111",
               "variantCode": "22111",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22111_soft_taco_supreme_fresco_786x786.png"
             }
           ]
         },
@@ -927,7 +985,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         },
         {
@@ -939,7 +998,8 @@
             "name": "Diablo Sauce Packet",
             "productCode": "22765",
             "variantCode": "22765",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22765_diablo_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -998,36 +1058,42 @@
           "name": "Discovery Luxe Box™",
           "quantity": 1,
           "bundleCode": "24589",
+          "imageUrl": "https://www.tacobell.com/images/24589_discovery_luxe_box_fresco_786x786.png",
           "choices": [
             {
               "name": "Mountain Dew Baja Midnight™",
               "productCode": "3782",
               "variantCode": "3781",
-              "variantName": "Medium Mountain Dew Baja Midnight™"
+              "variantName": "Medium Mountain Dew Baja Midnight™",
+              "imageUrl": "https://www.tacobell.com/images/3782_mtn_dew_baja_blast_midnight_fresco_786x984.png"
             },
             {
               "name": "Steak Double Dipping Burritos",
               "productCode": "23516",
               "variantCode": "23516",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/23516_steak_double_dipping_burrito_fresco_786x786.png"
             },
             {
               "name": "Spicy Ranch Sauce & Cheddar Crispies",
               "productCode": "4499",
               "variantCode": "4499",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/4499_side_spicy_ranch_sauce_and_cheddar_crispies_fresco_786x786.png"
             },
             {
               "name": "Chalupa Supreme",
               "productCode": "22850",
               "variantCode": "22850",
-              "variantName": "Chalupa Supreme - Seasoned Beef"
+              "variantName": "Chalupa Supreme - Seasoned Beef",
+              "imageUrl": "https://www.tacobell.com/images/22850_chalupa_supreme_fresco_786x786.png"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_fresco_786x786.png"
             }
           ]
         },
@@ -1037,24 +1103,28 @@
           "name": "Mexican Pizza Combo",
           "quantity": 1,
           "bundleCode": "22604",
+          "imageUrl": "https://www.tacobell.com/images/22604_mexican_pizza_combo_fresco_786x786.png",
           "choices": [
             {
               "name": "Pepsi®",
               "productCode": "1002",
               "variantCode": "1002",
-              "variantName": "Large Pepsi®"
+              "variantName": "Large Pepsi®",
+              "imageUrl": "https://www.tacobell.com/images/1002_pepsi_new_fresco_786x984.png"
             },
             {
               "name": "Veggie Mexican Pizza",
               "productCode": "23326",
               "variantCode": "23326",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/23326_veggie_mexican_pizza_fresco_786x786.png"
             },
             {
               "name": "Crunchy Taco Supreme®",
               "productCode": "22101",
               "variantCode": "22101",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22101_crunchy_taco_supreme_fresco_786x786.png"
             }
           ]
         }
@@ -1117,7 +1187,8 @@
             "name": "Creamy Sriracha Chicken Nacho Fries",
             "productCode": "28980",
             "variantCode": "28980",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/28980_creamy_sriracha_chicken_nacho_fries_fresco_786x786.png"
           }
         },
         {
@@ -1126,12 +1197,14 @@
           "name": "Happier Hour® Refresca",
           "quantity": 1,
           "bundleCode": "23557",
+          "imageUrl": "https://www.tacobell.com/images/23557_happier_hour_refresca_fresco_786x786.png",
           "choices": [
             {
               "name": "Strawberry Dream Refresca - Medium",
               "productCode": "3388",
               "variantCode": "3388",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/3688_strawberry_dream_refresca_fresco_786x984.png"
             }
           ]
         },
@@ -1144,7 +1217,8 @@
             "name": "Soft Taco",
             "productCode": "22110",
             "variantCode": "22110",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22110_soft_taco_fresco_786x786.png"
           }
         },
         {
@@ -1156,7 +1230,8 @@
             "name": "Chicken Quesadilla",
             "productCode": "22321",
             "variantCode": "22321",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22321_quesadilla_fresco_786x786.png"
           }
         },
         {
@@ -1168,7 +1243,8 @@
             "name": "Mild Sauce Packet",
             "productCode": "22763",
             "variantCode": "22763",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22763_mild_sauce_packet_fresco_786x786.png"
           }
         },
         {
@@ -1180,7 +1256,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         },
         {
@@ -1192,7 +1269,8 @@
             "name": "Diablo Sauce Packet",
             "productCode": "22765",
             "variantCode": "22765",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22765_diablo_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -1254,18 +1332,21 @@
           "name": "Doja Cat's Usual",
           "quantity": 1,
           "bundleCode": "28944",
+          "imageUrl": "https://www.tacobell.com/images/28944_cat_usual_fresco_786x786.png",
           "choices": [
             {
               "name": "Mexican Pizza",
               "productCode": "22303",
               "variantCode": "22303",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22303_mexican_pizza_fresco_786x786.png"
             },
             {
               "name": "Spicy Potato Soft Taco",
               "productCode": "22259",
               "variantCode": "22259",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22259_spicy_potato_soft_taco_fresco_786x786.png"
             }
           ]
         },
@@ -1278,7 +1359,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -1337,18 +1419,21 @@
           "name": "Doja Cat's Usual",
           "quantity": 1,
           "bundleCode": "28944",
+          "imageUrl": "https://www.tacobell.com/images/28944_cat_usual_fresco_786x786.png",
           "choices": [
             {
               "name": "Mexican Pizza",
               "productCode": "22303",
               "variantCode": "22303",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22303_mexican_pizza_fresco_786x786.png"
             },
             {
               "name": "Spicy Potato Soft Taco",
               "productCode": "22259",
               "variantCode": "22259",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22259_spicy_potato_soft_taco_fresco_786x786.png"
             }
           ]
         },
@@ -1361,7 +1446,8 @@
             "name": "Soft Taco",
             "productCode": "22110",
             "variantCode": "22110",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22110_soft_taco_fresco_786x786.png"
           }
         },
         {
@@ -1373,7 +1459,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -1432,18 +1519,21 @@
           "name": "Steak Double Dipping Burritos",
           "quantity": 1,
           "bundleCode": "23600",
+          "imageUrl": "https://www.tacobell.com/images/23600_steak_double_dipping_burrito_fresco_786x786.png",
           "choices": [
             {
               "name": "Steak Double Dipping Burritos",
               "productCode": "23516",
               "variantCode": "23516",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/23516_steak_double_dipping_burrito_fresco_786x786.png"
             },
             {
               "name": "Spicy Ranch Sauce & Cheddar Crispies",
               "productCode": "4499",
               "variantCode": "4499",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/4499_side_spicy_ranch_sauce_and_cheddar_crispies_fresco_786x786.png"
             }
           ]
         },
@@ -1456,7 +1546,8 @@
             "name": "Chicken Quesadilla",
             "productCode": "22321",
             "variantCode": "22321",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22321_quesadilla_fresco_786x786.png"
           }
         },
         {
@@ -1468,7 +1559,8 @@
             "name": "MTN DEW® Baja Blast™ Zero Sugar",
             "productCode": "1110",
             "variantCode": "1109",
-            "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar"
+            "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+            "imageUrl": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_fresco_786x984.png"
           }
         },
         {
@@ -1480,7 +1572,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         },
         {
@@ -1492,7 +1585,8 @@
             "name": "Diablo Sauce Packet",
             "productCode": "22765",
             "variantCode": "22765",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22765_diablo_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -1551,24 +1645,28 @@
           "name": "Paris Hilton's Usual",
           "quantity": 1,
           "bundleCode": "28943",
+          "imageUrl": "https://www.tacobell.com/images/28943_hilton_usual_fresco_786x786.png",
           "choices": [
             {
               "name": "Pepsi® Zero Sugar",
               "productCode": "1107",
               "variantCode": "1106",
-              "variantName": "Medium Pepsi® Zero Sugar"
+              "variantName": "Medium Pepsi® Zero Sugar",
+              "imageUrl": "https://www.tacobell.com/images/1107_pepsi_zero_sugar_fresco_786x984.png"
             },
             {
               "name": "Diablo Ranch Crispy Chicken Crunchwrap Slider",
               "productCode": "23919",
               "variantCode": "23919",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/23919_diablo_ranch_crispy_chicken_crunchwrap_slider_fresco_786x786.png"
             },
             {
               "name": "Crunchy Taco",
               "productCode": "22100",
               "variantCode": "22100",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22100_crunchy_taco_fresco_786x786.png"
             }
           ]
         },
@@ -1581,7 +1679,8 @@
             "name": "Chips and Nacho Cheese Sauce",
             "productCode": "22500",
             "variantCode": "22500",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_fresco_786x786.png"
           }
         },
         {
@@ -1593,7 +1692,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -1650,7 +1750,8 @@
             "name": "Chips and Nacho Cheese Sauce",
             "productCode": "22500",
             "variantCode": "22500",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_fresco_786x786.png"
           }
         }
       ],
@@ -1709,24 +1810,28 @@
           "name": "Kevin Hart's Usual",
           "quantity": 1,
           "bundleCode": "28942",
+          "imageUrl": "https://www.tacobell.com/images/28942_hart_usual_fresco_786x786.png",
           "choices": [
             {
               "name": "Pepsi®",
               "productCode": "1002",
               "variantCode": "1001",
-              "variantName": "Medium Pepsi®"
+              "variantName": "Medium Pepsi®",
+              "imageUrl": "https://www.tacobell.com/images/1002_pepsi_new_fresco_786x984.png"
             },
             {
               "name": "Burrito Supreme®",
               "productCode": "22201",
               "variantCode": "22217",
-              "variantName": "Burrito Supreme® - Steak"
+              "variantName": "Burrito Supreme® - Steak",
+              "imageUrl": "https://www.tacobell.com/images/22201_burrito_supreme_fresco_786x786.png"
             },
             {
               "name": "Soft Taco Supreme®",
               "productCode": "22111",
               "variantCode": "22111",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22111_soft_taco_supreme_fresco_786x786.png"
             }
           ]
         },
@@ -1739,7 +1844,8 @@
             "name": "Chicken Quesadilla",
             "productCode": "22321",
             "variantCode": "22321",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22321_quesadilla_fresco_786x786.png"
           }
         },
         {
@@ -1751,7 +1857,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         },
         {
@@ -1763,7 +1870,8 @@
             "name": "Diablo Sauce Packet",
             "productCode": "22765",
             "variantCode": "22765",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22765_diablo_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -1825,7 +1933,8 @@
             "name": "Bean Burrito",
             "productCode": "22200",
             "variantCode": "22200",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22200_bean_burrito_fresco_786x786.png"
           }
         },
         {
@@ -1837,7 +1946,8 @@
             "name": "Mexican Pizza",
             "productCode": "22303",
             "variantCode": "22303",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22303_mexican_pizza_fresco_786x786.png"
           }
         },
         {
@@ -1849,7 +1959,8 @@
             "name": "Chips and Nacho Cheese Sauce",
             "productCode": "22500",
             "variantCode": "22500",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_fresco_786x786.png"
           }
         },
         {
@@ -1861,7 +1972,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -1920,36 +2032,42 @@
           "name": "Supreme Luxe Box™",
           "quantity": 1,
           "bundleCode": "27276",
+          "imageUrl": "https://www.tacobell.com/images/27276_supreme_luxe_box_fresco_786x786.png",
           "choices": [
             {
               "name": "Pepsi®",
               "productCode": "1002",
               "variantCode": "1001",
-              "variantName": "Medium Pepsi®"
+              "variantName": "Medium Pepsi®",
+              "imageUrl": "https://www.tacobell.com/images/1002_pepsi_new_fresco_786x984.png"
             },
             {
               "name": "Black Bean Chalupa Supreme",
               "productCode": "23153",
               "variantCode": "23153",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/23153_black_bean_chalupa_fresco_786x786.png"
             },
             {
               "name": "Beefy 5-Layer Burrito",
               "productCode": "22167",
               "variantCode": "22167",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22167_beefy_5_layer_burrito_fresco_786x786.png"
             },
             {
               "name": "Crunchy Taco",
               "productCode": "22100",
               "variantCode": "22100",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22100_crunchy_taco_fresco_786x786.png"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_fresco_786x786.png"
             }
           ]
         },
@@ -1959,24 +2077,28 @@
           "name": "Chicken Quesadilla Combo",
           "quantity": 1,
           "bundleCode": "22607",
+          "imageUrl": "https://www.tacobell.com/images/22607_chicken_quesadilla_combo_fresco_786x786.png",
           "choices": [
             {
               "name": "MTN DEW® Baja Blast®",
               "productCode": "1027",
               "variantCode": "1027",
-              "variantName": "Large MTN DEW® Baja Blast®"
+              "variantName": "Large MTN DEW® Baja Blast®",
+              "imageUrl": "https://www.tacobell.com/images/1027_mountain_dew_baja_blast_fresco_786x984.png"
             },
             {
               "name": "Chicken Quesadilla",
               "productCode": "22321",
               "variantCode": "22321",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22321_quesadilla_fresco_786x786.png"
             },
             {
               "name": "Soft Taco Supreme®",
               "productCode": "22111",
               "variantCode": "22111",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22111_soft_taco_supreme_fresco_786x786.png"
             }
           ]
         },
@@ -1989,7 +2111,8 @@
             "name": "Hot Sauce Packet",
             "productCode": "22760",
             "variantCode": "22760",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22760_hot_sauce_packet_fresco_786x786.png"
           }
         },
         {
@@ -2001,7 +2124,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         },
         {
@@ -2013,7 +2137,8 @@
             "name": "Diablo Sauce Packet",
             "productCode": "22765",
             "variantCode": "22765",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22765_diablo_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -2072,18 +2197,21 @@
           "name": "Cantina Chicken Soft Taco",
           "quantity": 1,
           "bundleCode": "23470",
+          "imageUrl": "https://www.tacobell.com/images/23470_new_cantina_chicken_soft_taco_fresco_786x786.png",
           "choices": [
             {
               "name": "Cantina Chicken Soft Taco",
               "productCode": "29100",
               "variantCode": "29100",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/29100_new_cantina_chicken_soft_taco_fresco_786x786.png"
             },
             {
               "name": "Avocado Verde Salsa Sauce Packet",
               "productCode": "23476",
               "variantCode": "23476",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/23476_new_avocado_verde_salsa_sauce_packet_fresco_786x786.png"
             }
           ]
         },
@@ -2093,24 +2221,28 @@
           "name": "Chicken Quesadilla Combo",
           "quantity": 1,
           "bundleCode": "22607",
+          "imageUrl": "https://www.tacobell.com/images/22607_chicken_quesadilla_combo_fresco_786x786.png",
           "choices": [
             {
               "name": "Mountain Dew Baja Midnight™",
               "productCode": "3782",
               "variantCode": "3782",
-              "variantName": "Large Mountain Dew Baja Midnight™"
+              "variantName": "Large Mountain Dew Baja Midnight™",
+              "imageUrl": "https://www.tacobell.com/images/3782_mtn_dew_baja_blast_midnight_fresco_786x984.png"
             },
             {
               "name": "Chicken Quesadilla",
               "productCode": "22321",
               "variantCode": "22321",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22321_quesadilla_fresco_786x786.png"
             },
             {
               "name": "Soft Taco Supreme®",
               "productCode": "22111",
               "variantCode": "22111",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22111_soft_taco_supreme_fresco_786x786.png"
             }
           ]
         },
@@ -2123,7 +2255,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         },
         {
@@ -2135,7 +2268,8 @@
             "name": "Diablo Sauce Packet",
             "productCode": "22765",
             "variantCode": "22765",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22765_diablo_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -2197,7 +2331,8 @@
             "name": "Pretty Pink Baja Blast®",
             "productCode": "2456",
             "variantCode": "2454",
-            "variantName": "Small Pretty Pink Baja Blast®"
+            "variantName": "Small Pretty Pink Baja Blast®",
+            "imageUrl": "https://www.tacobell.com/images/2456_pretty_pink_baja_blast_fresco_786x984.png"
           }
         },
         {
@@ -2206,18 +2341,21 @@
           "name": "Cantina Chicken Soft Taco",
           "quantity": 1,
           "bundleCode": "23470",
+          "imageUrl": "https://www.tacobell.com/images/23470_new_cantina_chicken_soft_taco_fresco_786x786.png",
           "choices": [
             {
               "name": "Cantina Chicken Soft Taco",
               "productCode": "29100",
               "variantCode": "29100",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/29100_new_cantina_chicken_soft_taco_fresco_786x786.png"
             },
             {
               "name": "Avocado Verde Salsa Sauce Packet",
               "productCode": "23476",
               "variantCode": "23476",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/23476_new_avocado_verde_salsa_sauce_packet_fresco_786x786.png"
             }
           ]
         },
@@ -2230,7 +2368,8 @@
             "name": "Chicken Quesadilla",
             "productCode": "22321",
             "variantCode": "22321",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22321_quesadilla_fresco_786x786.png"
           }
         },
         {
@@ -2242,7 +2381,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -2309,7 +2449,8 @@
             "name": "Bean Burrito",
             "productCode": "22200",
             "variantCode": "22200",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22200_bean_burrito_fresco_786x786.png"
           }
         },
         {
@@ -2321,7 +2462,8 @@
             "name": "Cinnabon Delights® 2 Pack",
             "productCode": "30046",
             "variantCode": "30046",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/30046_cinnabon_delights_2_pack_fresco_786x786.png"
           }
         },
         {
@@ -2333,7 +2475,8 @@
             "name": "Chicken Quesadilla",
             "productCode": "22321",
             "variantCode": "22321",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22321_quesadilla_fresco_786x786.png"
           }
         },
         {
@@ -2345,7 +2488,8 @@
             "name": "MTN DEW® Baja Blast™ Zero Sugar",
             "productCode": "1110",
             "variantCode": "1108",
-            "variantName": "Small MTN DEW® Baja Blast™ Zero Sugar"
+            "variantName": "Small MTN DEW® Baja Blast™ Zero Sugar",
+            "imageUrl": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_fresco_786x984.png"
           }
         },
         {
@@ -2357,7 +2501,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -2424,7 +2569,8 @@
             "name": "Steak Gordita Crunch Duos 2pk",
             "productCode": "23799",
             "variantCode": "23799",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/23799_steak_gordita_crunch_sliders_fresco_786x786.png"
           }
         },
         {
@@ -2436,7 +2582,8 @@
             "name": "Chicken Quesadilla",
             "productCode": "22321",
             "variantCode": "22321",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22321_quesadilla_fresco_786x786.png"
           }
         },
         {
@@ -2448,7 +2595,8 @@
             "name": "Crunchwrap Supreme®",
             "productCode": "22362",
             "variantCode": "22362",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22362_crunchwrap_supreme_fresco_786x786.png"
           }
         },
         {
@@ -2460,7 +2608,8 @@
             "name": "G2 Gatorade® Fruit Punch",
             "productCode": "1099",
             "variantCode": "1098",
-            "variantName": "Medium G2 Gatorade® Fruit Punch"
+            "variantName": "Medium G2 Gatorade® Fruit Punch",
+            "imageUrl": "https://www.tacobell.com/images/1099_gatorade_g2_fruit_punch_fresco_786x984.png"
           }
         },
         {
@@ -2469,36 +2618,42 @@
           "name": "Supreme Luxe Box™",
           "quantity": 1,
           "bundleCode": "27276",
+          "imageUrl": "https://www.tacobell.com/images/27276_supreme_luxe_box_fresco_786x786.png",
           "choices": [
             {
               "name": "Tropicana® Original Lemonade",
               "productCode": "3077",
               "variantCode": "3076",
-              "variantName": "Medium Tropicana® Original Lemonade"
+              "variantName": "Medium Tropicana® Original Lemonade",
+              "imageUrl": "https://www.tacobell.com/images/3077_lemonade_fresco_786x984.png"
             },
             {
               "name": "Black Bean Chalupa Supreme",
               "productCode": "23153",
               "variantCode": "23153",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/23153_black_bean_chalupa_fresco_786x786.png"
             },
             {
               "name": "Beefy 5-Layer Burrito",
               "productCode": "22167",
               "variantCode": "22167",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22167_beefy_5_layer_burrito_fresco_786x786.png"
             },
             {
               "name": "Crunchy Taco",
               "productCode": "22100",
               "variantCode": "22100",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22100_crunchy_taco_fresco_786x786.png"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_fresco_786x786.png"
             }
           ]
         },
@@ -2511,7 +2666,8 @@
             "name": "Hot Sauce Packet",
             "productCode": "22760",
             "variantCode": "22760",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22760_hot_sauce_packet_fresco_786x786.png"
           }
         },
         {
@@ -2523,7 +2679,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         },
         {
@@ -2535,7 +2692,8 @@
             "name": "Diablo Sauce Packet",
             "productCode": "22765",
             "variantCode": "22765",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22765_diablo_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -2599,18 +2757,21 @@
           "name": "$3 Decades Deal",
           "quantity": 1,
           "bundleCode": "24619",
+          "imageUrl": "https://www.tacobell.com/images/24619_ncc_deal_fresco_786x786.png",
           "choices": [
             {
               "name": "MTN DEW® Baja Blast™ Zero Sugar",
               "productCode": "1110",
               "variantCode": "1109",
-              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar"
+              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+              "imageUrl": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_fresco_786x984.png"
             },
             {
               "name": "Naked Chicken Chalupa",
               "productCode": "24200",
               "variantCode": "24200",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/24200_naked_chicken_chalupa_fresco_786x786.png"
             }
           ]
         },
@@ -2623,7 +2784,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -2687,30 +2849,35 @@
           "name": "Build Your Own Luxe Cravings Box",
           "quantity": 1,
           "bundleCode": "23551",
+          "imageUrl": "https://www.tacobell.com/images/23551_build_your_own_luxe_box_new_fresco_786x786.png",
           "choices": [
             {
               "name": "Cheesy Gordita Crunch",
               "productCode": "22813",
               "variantCode": "22813",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22813_cheesy_gordita_crunch_fresco_786x786.png"
             },
             {
               "name": "Spicy Potato Soft Taco",
               "productCode": "22259",
               "variantCode": "22259",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22259_spicy_potato_soft_taco_fresco_786x786.png"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_fresco_786x786.png"
             },
             {
               "name": "Pepsi®",
               "productCode": "1002",
               "variantCode": "1001",
-              "variantName": "Medium Pepsi®"
+              "variantName": "Medium Pepsi®",
+              "imageUrl": "https://www.tacobell.com/images/1002_pepsi_new_fresco_786x984.png"
             }
           ]
         },
@@ -2720,30 +2887,35 @@
           "name": "Build Your Own Luxe Cravings Box",
           "quantity": 1,
           "bundleCode": "23551",
+          "imageUrl": "https://www.tacobell.com/images/23551_build_your_own_luxe_box_new_fresco_786x786.png",
           "choices": [
             {
               "name": "Cheese Quesadilla",
               "productCode": "22320",
               "variantCode": "22320",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22320_cheese_quesadilla_fresco_786x786.png"
             },
             {
               "name": "Soft Taco",
               "productCode": "22110",
               "variantCode": "22110",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22110_soft_taco_fresco_786x786.png"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_fresco_786x786.png"
             },
             {
               "name": "MTN DEW® Baja Blast™ Zero Sugar",
               "productCode": "1110",
               "variantCode": "1109",
-              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar"
+              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+              "imageUrl": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_fresco_786x984.png"
             }
           ]
         },
@@ -2756,7 +2928,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -2823,7 +2996,8 @@
             "name": "Chips and Nacho Cheese Sauce",
             "productCode": "22500",
             "variantCode": "22500",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_fresco_786x786.png"
           }
         },
         {
@@ -2832,18 +3006,21 @@
           "name": "Nacho Fries",
           "quantity": 1,
           "bundleCode": "28095",
+          "imageUrl": "https://www.tacobell.com/images/28095_nacho_fries_fresco_786x786.png",
           "choices": [
             {
               "name": "Seasoned Fries",
               "productCode": "28068",
               "variantCode": "28068",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/28068_seasoned_fries_fresco_786x786.png"
             },
             {
               "name": "Nacho-Cheese Sauce",
               "productCode": "2784",
               "variantCode": "2784",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/2784_nacho_cheese_sauce_fresco_786x786.png"
             }
           ]
         },
@@ -2853,24 +3030,28 @@
           "name": "Chicken Quesadilla Combo",
           "quantity": 1,
           "bundleCode": "22607",
+          "imageUrl": "https://www.tacobell.com/images/22607_chicken_quesadilla_combo_fresco_786x786.png",
           "choices": [
             {
               "name": "MTN DEW® Baja Blast™ Zero Sugar",
               "productCode": "1110",
               "variantCode": "1110",
-              "variantName": "Large MTN DEW® Baja Blast™ Zero Sugar"
+              "variantName": "Large MTN DEW® Baja Blast™ Zero Sugar",
+              "imageUrl": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_fresco_786x984.png"
             },
             {
               "name": "Chicken Quesadilla",
               "productCode": "22321",
               "variantCode": "22321",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22321_quesadilla_fresco_786x786.png"
             },
             {
               "name": "Soft Taco Supreme®",
               "productCode": "22111",
               "variantCode": "22111",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22111_soft_taco_supreme_fresco_786x786.png"
             }
           ]
         },
@@ -2883,7 +3064,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -2950,7 +3132,8 @@
             "name": "MTN DEW® Baja Blast®",
             "productCode": "1027",
             "variantCode": "1026",
-            "variantName": "Medium MTN DEW® Baja Blast®"
+            "variantName": "Medium MTN DEW® Baja Blast®",
+            "imageUrl": "https://www.tacobell.com/images/1027_mountain_dew_baja_blast_fresco_786x984.png"
           }
         },
         {
@@ -2962,7 +3145,8 @@
             "name": "Mexican Pizza",
             "productCode": "22303",
             "variantCode": "22303",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22303_mexican_pizza_fresco_786x786.png"
           }
         },
         {
@@ -2974,7 +3158,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -3041,7 +3226,8 @@
             "name": "Bean Burrito",
             "productCode": "22200",
             "variantCode": "22200",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22200_bean_burrito_fresco_786x786.png"
           }
         },
         {
@@ -3053,7 +3239,8 @@
             "name": "Soft Taco Supreme®",
             "productCode": "22111",
             "variantCode": "22111",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22111_soft_taco_supreme_fresco_786x786.png"
           }
         },
         {
@@ -3065,7 +3252,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -3129,36 +3317,42 @@
           "name": "Discovery Luxe Box™",
           "quantity": 1,
           "bundleCode": "29189",
+          "imageUrl": "https://www.tacobell.com/images/29189_discovery_luxe_box_fresco_786x786.png",
           "choices": [
             {
               "name": "MTN DEW® Baja Blast™ Zero Sugar",
               "productCode": "1110",
               "variantCode": "1109",
-              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar"
+              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+              "imageUrl": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_fresco_786x984.png"
             },
             {
               "name": "Naked Chicken Chalupa",
               "productCode": "24200",
               "variantCode": "24200",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/24200_naked_chicken_chalupa_fresco_786x786.png"
             },
             {
               "name": "Cheesy Bean and Rice Burrito",
               "productCode": "22283",
               "variantCode": "22283",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22283_cheesy_bean_and_rice_burrito_fresco_786x786.png"
             },
             {
               "name": "Soft Taco",
               "productCode": "22110",
               "variantCode": "22110",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22110_soft_taco_fresco_786x786.png"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_fresco_786x786.png"
             }
           ]
         },
@@ -3171,7 +3365,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -3238,7 +3433,8 @@
             "name": "Bean Burrito",
             "productCode": "22200",
             "variantCode": "22200",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22200_bean_burrito_fresco_786x786.png"
           }
         },
         {
@@ -3250,7 +3446,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -3314,24 +3511,28 @@
           "name": "Mexican Pizza Combo",
           "quantity": 1,
           "bundleCode": "22604",
+          "imageUrl": "https://www.tacobell.com/images/22604_mexican_pizza_combo_fresco_786x786.png",
           "choices": [
             {
               "name": "Lipton® Unsweetened Iced Tea",
               "productCode": "1077",
               "variantCode": "1077",
-              "variantName": "Large Lipton® Unsweetened Iced Tea"
+              "variantName": "Large Lipton® Unsweetened Iced Tea",
+              "imageUrl": "https://www.tacobell.com/images/1077_lipton_unsweetened_iced_tea_new_fresco_786x984.png"
             },
             {
               "name": "Mexican Pizza",
               "productCode": "22303",
               "variantCode": "22303",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22303_mexican_pizza_fresco_786x786.png"
             },
             {
               "name": "Soft Taco Supreme®",
               "productCode": "22111",
               "variantCode": "22111",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22111_soft_taco_supreme_fresco_786x786.png"
             }
           ]
         },
@@ -3344,7 +3545,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -3411,7 +3613,8 @@
             "name": "Crispy Chicken Chipotle Bacon Melt Burrito",
             "productCode": "29198",
             "variantCode": "29198",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/29198_crispy_chicken_chipotle_bacon_melt_burrito_fresco_786x786.png"
           }
         },
         {
@@ -3423,7 +3626,8 @@
             "name": "Chicken Quesadilla",
             "productCode": "22321",
             "variantCode": "22321",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22321_quesadilla_fresco_786x786.png"
           }
         },
         {
@@ -3435,7 +3639,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_fresco_786x786.png"
           }
         },
         {
@@ -3447,7 +3652,8 @@
             "name": "Diablo Sauce Packet",
             "productCode": "22765",
             "variantCode": "22765",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22765_diablo_sauce_packet_fresco_786x786.png"
           }
         }
       ],
@@ -3514,7 +3720,8 @@
             "name": "Bean Burrito",
             "productCode": "22200",
             "variantCode": "22200",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22200_bean_burrito_640x650.jpg"
           }
         },
         {
@@ -3526,7 +3733,8 @@
             "name": "Fresca Pepper Jack Steak Burrito",
             "productCode": "28788",
             "variantCode": "28788",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/28788_fresca_pepper_jack_steak_burrito_640x650.jpg"
           }
         },
         {
@@ -3538,7 +3746,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
           }
         },
         {
@@ -3550,7 +3759,8 @@
             "name": "Diablo Sauce Packet",
             "productCode": "22765",
             "variantCode": "22765",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22765_diablo_sauce_packet_640x650.jpg"
           }
         }
       ],
@@ -3614,36 +3824,42 @@
           "name": "Supreme Luxe Box™",
           "quantity": 1,
           "bundleCode": "27276",
+          "imageUrl": "https://www.tacobell.com/images/27276_supreme_luxe_box_640x650.jpg",
           "choices": [
             {
               "name": "MTN DEW® Baja Blast™ Zero Sugar",
               "productCode": "1110Main",
               "variantCode": "1109",
-              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar"
+              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+              "imageUrl": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_640x650.jpg"
             },
             {
               "name": "Chalupa Supreme - Steak",
               "productCode": "22851",
               "variantCode": "22851",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22851_steak_chalupa_supreme_640x650.jpg"
             },
             {
               "name": "Beefy 5-Layer Burrito",
               "productCode": "22167",
               "variantCode": "22167",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22167_beefy_5_layer_burrito_640x650.jpg"
             },
             {
               "name": "Soft Taco Supreme®",
               "productCode": "22111",
               "variantCode": "22111",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22111_soft_taco_supreme_640x650.jpg"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg"
             }
           ]
         },
@@ -3656,7 +3872,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
           }
         },
         {
@@ -3668,7 +3885,8 @@
             "name": "Diablo Sauce Packet",
             "productCode": "22765",
             "variantCode": "22765",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22765_diablo_sauce_packet_640x650.jpg"
           }
         }
       ],
@@ -3732,18 +3950,21 @@
           "name": "Nacho Fries",
           "quantity": 1,
           "bundleCode": "28095",
+          "imageUrl": "https://www.tacobell.com/images/28095_nacho_fries_640x650.jpg",
           "choices": [
             {
               "name": "Seasoned Fries",
               "productCode": "28068",
               "variantCode": "28068",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/28068_seasoned_fries_640x650.jpg"
             },
             {
               "name": "Nacho-Cheese Sauce",
               "productCode": "2784",
               "variantCode": "2784",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/2784_nacho_cheese_sauce_640x650.jpg"
             }
           ]
         },
@@ -3756,7 +3977,8 @@
             "name": "$1 Meximelt®",
             "productCode": "21922",
             "variantCode": "21922",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22310_meximelt_640x650.jpg"
           }
         },
         {
@@ -3768,7 +3990,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
           }
         }
       ],
@@ -3832,30 +4055,35 @@
           "name": "Build Your Own Luxe Cravings Box",
           "quantity": 1,
           "bundleCode": "23551",
+          "imageUrl": "https://www.tacobell.com/images/23551_build_your_own_luxe_box_new_640x650.jpg",
           "choices": [
             {
               "name": "Cheese Quesadilla",
               "productCode": "22320",
               "variantCode": "22320",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg"
             },
             {
               "name": "Soft Taco",
               "productCode": "22110",
               "variantCode": "22110",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg"
             },
             {
               "name": "MTN DEW® Baja Blast™ Zero Sugar",
               "productCode": "1110Main",
               "variantCode": "1109",
-              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar"
+              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+              "imageUrl": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_640x650.jpg"
             }
           ]
         },
@@ -3868,7 +4096,8 @@
             "name": "Pepper Jack Steak Nacho Fries",
             "productCode": "23936",
             "variantCode": "23936",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/23936_pepper_jack_steak_nacho_fries_640x650.jpg"
           }
         },
         {
@@ -3880,7 +4109,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
           }
         },
         {
@@ -3892,7 +4122,8 @@
             "name": "Diablo Sauce Packet",
             "productCode": "22765",
             "variantCode": "22765",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22765_diablo_sauce_packet_640x650.jpg"
           }
         }
       ],
@@ -3956,30 +4187,35 @@
           "name": "Build Your Own Luxe Cravings Box",
           "quantity": 1,
           "bundleCode": "23551",
+          "imageUrl": "https://www.tacobell.com/images/23551_build_your_own_luxe_box_new_640x650.jpg",
           "choices": [
             {
               "name": "Cheese Quesadilla",
               "productCode": "22320",
               "variantCode": "22320",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg"
             },
             {
               "name": "Soft Taco",
               "productCode": "22110",
               "variantCode": "22110",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg"
             },
             {
               "name": "MTN DEW® Baja Blast™ Zero Sugar",
               "productCode": "1110Main",
               "variantCode": "1109",
-              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar"
+              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+              "imageUrl": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_640x650.jpg"
             }
           ]
         },
@@ -3992,7 +4228,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
           }
         },
         {
@@ -4004,7 +4241,8 @@
             "name": "Diablo Sauce Packet",
             "productCode": "22765",
             "variantCode": "22765",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22765_diablo_sauce_packet_640x650.jpg"
           }
         }
       ],
@@ -4068,30 +4306,35 @@
           "name": "Build Your Own Luxe Cravings Box",
           "quantity": 1,
           "bundleCode": "23551",
+          "imageUrl": "https://www.tacobell.com/images/23551_build_your_own_luxe_box_new_640x650.jpg",
           "choices": [
             {
               "name": "Cheese Quesadilla",
               "productCode": "22320",
               "variantCode": "22320",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg"
             },
             {
               "name": "Soft Taco",
               "productCode": "22110",
               "variantCode": "22110",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg"
             },
             {
               "name": "MTN DEW® Baja Blast™ Zero Sugar",
               "productCode": "1110Main",
               "variantCode": "1109",
-              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar"
+              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+              "imageUrl": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_640x650.jpg"
             }
           ]
         },
@@ -4104,7 +4347,8 @@
             "name": "Enchirito®",
             "productCode": "22307",
             "variantCode": "22307",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22307_enchirito_640x650.jpg"
           }
         },
         {
@@ -4116,7 +4360,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
           }
         },
         {
@@ -4128,7 +4373,8 @@
             "name": "Diablo Sauce Packet",
             "productCode": "22765",
             "variantCode": "22765",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22765_diablo_sauce_packet_640x650.jpg"
           }
         }
       ],
@@ -4192,30 +4438,35 @@
           "name": "Build Your Own Luxe Cravings Box",
           "quantity": 1,
           "bundleCode": "23551",
+          "imageUrl": "https://www.tacobell.com/images/23551_build_your_own_luxe_box_new_640x650.jpg",
           "choices": [
             {
               "name": "Cheese Quesadilla",
               "productCode": "22320",
               "variantCode": "22320",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg"
             },
             {
               "name": "Soft Taco",
               "productCode": "22110",
               "variantCode": "22110",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg"
             },
             {
               "name": "MTN DEW® Baja Blast™ Zero Sugar",
               "productCode": "1110Main",
               "variantCode": "1109",
-              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar"
+              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+              "imageUrl": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_640x650.jpg"
             }
           ]
         },
@@ -4228,7 +4479,8 @@
             "name": "Melty Pepper Jack Steak Burrito",
             "productCode": "28787",
             "variantCode": "28787",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/28787_melty_pepper_jack_steak_burrito_640x650.jpg"
           }
         },
         {
@@ -4240,7 +4492,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
           }
         }
       ],
@@ -4304,30 +4557,35 @@
           "name": "Build Your Own Luxe Cravings Box",
           "quantity": 1,
           "bundleCode": "23551",
+          "imageUrl": "https://www.tacobell.com/images/23551_build_your_own_luxe_box_new_640x650.jpg",
           "choices": [
             {
               "name": "Cheese Quesadilla",
               "productCode": "22320",
               "variantCode": "22320",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg"
             },
             {
               "name": "Soft Taco",
               "productCode": "22110",
               "variantCode": "22110",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg"
             },
             {
               "name": "MTN DEW® Baja Blast™ Zero Sugar",
               "productCode": "1110Main",
               "variantCode": "1109",
-              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar"
+              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+              "imageUrl": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_640x650.jpg"
             }
           ]
         },
@@ -4340,7 +4598,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
           }
         },
         {
@@ -4352,7 +4611,8 @@
             "name": "Diablo Sauce Packet",
             "productCode": "22765",
             "variantCode": "22765",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22765_diablo_sauce_packet_640x650.jpg"
           }
         }
       ],
@@ -4416,30 +4676,35 @@
           "name": "Build Your Own Luxe Cravings Box",
           "quantity": 1,
           "bundleCode": "23551",
+          "imageUrl": "https://www.tacobell.com/images/23551_build_your_own_luxe_box_new_640x650.jpg",
           "choices": [
             {
               "name": "Cheese Quesadilla",
               "productCode": "22320",
               "variantCode": "22320",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg"
             },
             {
               "name": "Soft Taco",
               "productCode": "22110",
               "variantCode": "22110",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg"
             },
             {
               "name": "MTN DEW® Baja Blast®",
               "productCode": "1027Main",
               "variantCode": "1026",
-              "variantName": "Medium MTN DEW® Baja Blast®"
+              "variantName": "Medium MTN DEW® Baja Blast®",
+              "imageUrl": "https://www.tacobell.com/images/1027_mountain_dew_baja_blast_640x650.jpg"
             }
           ]
         },
@@ -4452,7 +4717,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
           }
         },
         {
@@ -4464,7 +4730,8 @@
             "name": "Diablo Sauce Packet",
             "productCode": "22765",
             "variantCode": "22765",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22765_diablo_sauce_packet_640x650.jpg"
           }
         }
       ],
@@ -4531,7 +4798,8 @@
             "name": "Veggie Mexican Pizza",
             "productCode": "23326",
             "variantCode": "23326",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/23326_veggie_mexican_pizza_640x650.jpg"
           }
         },
         {
@@ -4543,7 +4811,8 @@
             "name": "Creamy Chipotle Crispy Chicken Crunchwrap Slider",
             "productCode": "23793",
             "variantCode": "23793",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/23793_creamy_chipotle_crispy_chicken_crunchwrap_slider_640x650.jpg"
           }
         },
         {
@@ -4555,7 +4824,8 @@
             "name": "Soft Taco",
             "productCode": "22110",
             "variantCode": "22110",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg"
           }
         },
         {
@@ -4567,7 +4837,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
           }
         },
         {
@@ -4576,18 +4847,21 @@
           "name": "Chips and Nacho Supreme Dip",
           "quantity": 1,
           "bundleCode": "25509",
+          "imageUrl": "https://www.tacobell.com/images/25509_chips_and_nacho_supreme_dip_new_640x650.jpg",
           "choices": [
             {
               "name": "Chips",
               "productCode": "25507",
               "variantCode": "25507",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/25507_chips_640x650.jpg"
             },
             {
               "name": "Supreme Dip",
               "productCode": "25508",
               "variantCode": "25508",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/25508_supreme_dip_new_640x650.jpg"
             }
           ]
         }
@@ -4655,7 +4929,8 @@
             "name": "Soft Taco",
             "productCode": "22110",
             "variantCode": "22110",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg"
           }
         },
         {
@@ -4667,7 +4942,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
           }
         },
         {
@@ -4676,30 +4952,35 @@
           "name": "Build Your Own Luxe Cravings Box",
           "quantity": 1,
           "bundleCode": "23551",
+          "imageUrl": "https://www.tacobell.com/images/23550_build_your_own_luxe_cravings_box_640x650.jpg",
           "choices": [
             {
               "name": "Cheese Quesadilla",
               "productCode": "22320",
               "variantCode": "22320",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg"
             },
             {
               "name": "Bean Burrito",
               "productCode": "22200",
               "variantCode": "22200",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22200_bean_burrito_640x650.jpg"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg"
             },
             {
               "name": "MTN DEW® Baja Blast™ Zero Sugar",
               "productCode": "1110Main",
               "variantCode": "1109",
-              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar"
+              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+              "imageUrl": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_640x650.jpg"
             }
           ]
         }
@@ -4767,7 +5048,8 @@
             "name": "Mexican Pizza",
             "productCode": "22303",
             "variantCode": "22303",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22303_mexican_pizza_640x650.jpg"
           }
         },
         {
@@ -4779,7 +5061,8 @@
             "name": "Nacho Cheese Doritos® Locos Tacos",
             "productCode": "22172",
             "variantCode": "22172",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22172_nacho_cheese_doritos_locos_tacos_640x650.jpg"
           }
         },
         {
@@ -4788,36 +5071,42 @@
           "name": "Supreme Luxe Box",
           "quantity": 1,
           "bundleCode": "27276",
+          "imageUrl": "https://www.tacobell.com/images/27276_supreme_luxe_box_640x650.jpg",
           "choices": [
             {
               "name": "Dr Pepper®",
               "productCode": "1017Main",
               "variantCode": "1016",
-              "variantName": "Medium Dr Pepper®"
+              "variantName": "Medium Dr Pepper®",
+              "imageUrl": "https://www.tacobell.com/images/1017_dr_pepper_640x650.jpg"
             },
             {
               "name": "Black Bean Chalupa Supreme",
               "productCode": "23153",
               "variantCode": "23153",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/23153_black_bean_chalupa_640x650.jpg"
             },
             {
               "name": "Beefy 5-Layer Burrito",
               "productCode": "22167",
               "variantCode": "22167",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22167_beefy_5_layer_burrito_640x650.jpg"
             },
             {
               "name": "Crunchy Taco",
               "productCode": "22100",
               "variantCode": "22100",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22100_crunchy_taco_640x650.jpg"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg"
             }
           ]
         },
@@ -4827,36 +5116,42 @@
           "name": "Supreme Luxe Box",
           "quantity": 1,
           "bundleCode": "27276",
+          "imageUrl": "https://www.tacobell.com/images/27276_supreme_luxe_box_640x650.jpg",
           "choices": [
             {
               "name": "Brisk® Mango Fiesta",
               "productCode": "1219Main",
               "variantCode": "1218",
-              "variantName": "Medium Brisk® Mango Fiesta"
+              "variantName": "Medium Brisk® Mango Fiesta",
+              "imageUrl": "https://www.tacobell.com/images/1219_brisk_mango_fiesta_new_640x650.jpg"
             },
             {
               "name": "Chalupa Supreme - Chicken",
               "productCode": "22852",
               "variantCode": "22852",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22852_chicken_chalupa_supreme_640x650.jpg"
             },
             {
               "name": "Beefy 5-Layer Burrito",
               "productCode": "22167",
               "variantCode": "22167",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22167_beefy_5_layer_burrito_640x650.jpg"
             },
             {
               "name": "Crunchy Taco",
               "productCode": "22100",
               "variantCode": "22100",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22100_crunchy_taco_640x650.jpg"
             },
             {
               "name": "Cinnamon Twists",
               "productCode": "22525",
               "variantCode": "22525",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22525_cinnamon_twists_640x650.jpg"
             }
           ]
         },
@@ -4866,36 +5161,42 @@
           "name": "Supreme Luxe Box",
           "quantity": 1,
           "bundleCode": "27276",
+          "imageUrl": "https://www.tacobell.com/images/27276_supreme_luxe_box_640x650.jpg",
           "choices": [
             {
               "name": "Pepsi® Zero Sugar",
               "productCode": "1107Main",
               "variantCode": "1106",
-              "variantName": "Medium Pepsi® Zero Sugar"
+              "variantName": "Medium Pepsi® Zero Sugar",
+              "imageUrl": "https://www.tacobell.com/images/1107_pepsi_zero_sugar_640x650.jpg"
             },
             {
               "name": "Chalupa Supreme - Chicken",
               "productCode": "22852",
               "variantCode": "22852",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22852_chicken_chalupa_supreme_640x650.jpg"
             },
             {
               "name": "Beefy 5-Layer Burrito",
               "productCode": "22167",
               "variantCode": "22167",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22167_beefy_5_layer_burrito_640x650.jpg"
             },
             {
               "name": "Crunchy Taco",
               "productCode": "22100",
               "variantCode": "22100",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22100_crunchy_taco_640x650.jpg"
             },
             {
               "name": "Cinnamon Twists",
               "productCode": "22525",
               "variantCode": "22525",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22525_cinnamon_twists_640x650.jpg"
             }
           ]
         }
@@ -4963,7 +5264,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
           }
         },
         {
@@ -4972,30 +5274,35 @@
           "name": "Build Your Own Luxe Cravings Box",
           "quantity": 1,
           "bundleCode": "23551",
+          "imageUrl": "https://www.tacobell.com/images/23550_build_your_own_luxe_cravings_box_640x650.jpg",
           "choices": [
             {
               "name": "Cheese Quesadilla",
               "productCode": "22320",
               "variantCode": "22320",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg"
             },
             {
               "name": "Soft Taco",
               "productCode": "22110",
               "variantCode": "22110",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg"
             },
             {
               "name": "MTN DEW® Baja Blast™ Zero Sugar",
               "productCode": "1110Main",
               "variantCode": "1109",
-              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar"
+              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+              "imageUrl": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_640x650.jpg"
             }
           ]
         }
@@ -5063,7 +5370,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
           }
         },
         {
@@ -5072,30 +5380,35 @@
           "name": "Discovery Luxe Box",
           "quantity": 1,
           "bundleCode": "27058",
+          "imageUrl": "https://www.tacobell.com/images/27058_discovery_box_640x650.jpg",
           "choices": [
             {
               "name": "MTN DEW® Baja Blast™ Zero Sugar",
               "productCode": "1110Main",
               "variantCode": "1109",
-              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar"
+              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+              "imageUrl": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_640x650.jpg"
             },
             {
               "name": "Chicken Bacon Ranch Street Chalupas",
               "productCode": "27057",
               "variantCode": "27057",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/27057_chicken_bacon_ranch_street_chalupas_640x650.jpg"
             },
             {
               "name": "Cheesy Bean and Rice Burrito",
               "productCode": "22283",
               "variantCode": "22283",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22283_cheesy_bean_and_rice_burrito_640x650.jpg"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg"
             }
           ]
         }
@@ -5163,7 +5476,8 @@
             "name": "Cheesy Toasted Breakfast Burrito Sausage",
             "productCode": "30180",
             "variantCode": "30180",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/30180_cheesy_toasted_breakfast_burrito_sausage_640x650.jpg"
           }
         },
         {
@@ -5175,7 +5489,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
           }
         }
       ],
@@ -5242,7 +5557,8 @@
             "name": "Soft Taco",
             "productCode": "22110",
             "variantCode": "22110",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg"
           }
         },
         {
@@ -5251,30 +5567,35 @@
           "name": "Build Your Own Luxe Cravings Box",
           "quantity": 1,
           "bundleCode": "23551",
+          "imageUrl": "https://www.tacobell.com/images/23550_build_your_own_luxe_cravings_box_640x650.jpg",
           "choices": [
             {
               "name": "Cheese Quesadilla",
               "productCode": "22320",
               "variantCode": "22320",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg"
             },
             {
               "name": "Soft Taco",
               "productCode": "22110",
               "variantCode": "22110",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg"
             },
             {
               "name": "MTN DEW® Baja Blast™ Zero Sugar",
               "productCode": "1110Main",
               "variantCode": "1109",
-              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar"
+              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+              "imageUrl": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_640x650.jpg"
             }
           ]
         }
@@ -5342,7 +5663,8 @@
             "name": "Chicken Bacon Ranch Nacho Fries",
             "productCode": "23895",
             "variantCode": "23895",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/23895_chicken_bacon_ranch_nacho_fries_640x650.jpg"
           }
         },
         {
@@ -5354,7 +5676,8 @@
             "name": "Chicken Quesadilla",
             "productCode": "22321",
             "variantCode": "22321",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22321_quesadilla_640x650.jpg"
           }
         },
         {
@@ -5366,7 +5689,8 @@
             "name": "Soft Taco Supreme®",
             "productCode": "22111",
             "variantCode": "22111",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22111_soft_taco_supreme_640x650.jpg"
           }
         },
         {
@@ -5375,12 +5699,14 @@
           "name": "Happier Hour® Freeze",
           "quantity": 1,
           "bundleCode": "23543",
+          "imageUrl": "https://www.tacobell.com/images/23543_happier_hour_freeze_640x650.jpg",
           "choices": [
             {
               "name": "MTN DEW® Baja Blast® Freeze",
               "productCode": "1491Main",
               "variantCode": "1491",
-              "variantName": "MTN DEW® Baja Blast® Freeze - Regular"
+              "variantName": "MTN DEW® Baja Blast® Freeze - Regular",
+              "imageUrl": "https://www.tacobell.com/images/1491_mtn_dew_baja_blast_freeze_640x650.jpg"
             }
           ]
         }
@@ -5448,7 +5774,8 @@
             "name": "Mexican Pizza",
             "productCode": "22303",
             "variantCode": "22303",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22303_mexican_pizza_640x650.jpg"
           }
         },
         {
@@ -5460,7 +5787,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
           }
         },
         {
@@ -5472,7 +5800,8 @@
             "name": "Diablo Sauce Packet",
             "productCode": "22765",
             "variantCode": "22765",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22765_diablo_sauce_packet_640x650.jpg"
           }
         },
         {
@@ -5481,30 +5810,35 @@
           "name": "Build Your Own Luxe Cravings Box",
           "quantity": 1,
           "bundleCode": "23551",
+          "imageUrl": "https://www.tacobell.com/images/23550_build_your_own_luxe_cravings_box_640x650.jpg",
           "choices": [
             {
               "name": "Cheese Quesadilla",
               "productCode": "22320",
               "variantCode": "22320",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg"
             },
             {
               "name": "Bean Burrito",
               "productCode": "22200",
               "variantCode": "22200",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22200_bean_burrito_640x650.jpg"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg"
             },
             {
               "name": "MTN DEW® Baja Blast®",
               "productCode": "1027Main",
               "variantCode": "1026",
-              "variantName": "Medium MTN DEW® Baja Blast®"
+              "variantName": "Medium MTN DEW® Baja Blast®",
+              "imageUrl": "https://www.tacobell.com/images/1027_mountain_dew_baja_blast_640x650.jpg"
             }
           ]
         }
@@ -5572,7 +5906,8 @@
             "name": "Avocado Ranch Chicken Stacker",
             "productCode": "25500",
             "variantCode": "25500",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/25500_chipotle_ranch_chicken_stacker_640x650.jpg"
           }
         },
         {
@@ -5584,7 +5919,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
           }
         },
         {
@@ -5596,7 +5932,8 @@
             "name": "Cinnabon Delights® 2 Pack",
             "productCode": "30046",
             "variantCode": "30046",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/30046_cinnabon_delights_2_pack_640x650.jpg"
           }
         },
         {
@@ -5605,18 +5942,21 @@
           "name": "Chips and Nacho Supreme Dip",
           "quantity": 1,
           "bundleCode": "25509",
+          "imageUrl": "https://www.tacobell.com/images/25509_chips_and_nacho_supreme_dip_new_640x650.jpg",
           "choices": [
             {
               "name": "Chips",
               "productCode": "25507",
               "variantCode": "25507",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/25507_chips_640x650.jpg"
             },
             {
               "name": "Supreme Dip",
               "productCode": "25508",
               "variantCode": "25508",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/25508_supreme_dip_new_640x650.jpg"
             }
           ]
         }
@@ -5684,7 +6024,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
           }
         },
         {
@@ -5693,30 +6034,35 @@
           "name": "Build Your Own Luxe Cravings Box",
           "quantity": 1,
           "bundleCode": "23551",
+          "imageUrl": "https://www.tacobell.com/images/23550_build_your_own_luxe_cravings_box_640x650.jpg",
           "choices": [
             {
               "name": "Cheese Quesadilla",
               "productCode": "22320",
               "variantCode": "22320",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg"
             },
             {
               "name": "Soft Taco",
               "productCode": "22110",
               "variantCode": "22110",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg"
             },
             {
               "name": "MTN DEW® Baja Blast™ Zero Sugar",
               "productCode": "1110Main",
               "variantCode": "1109",
-              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar"
+              "variantName": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+              "imageUrl": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_640x650.jpg"
             }
           ]
         }
@@ -5784,7 +6130,8 @@
             "name": "Avocado Ranch Chicken Stacker",
             "productCode": "25500",
             "variantCode": "25500",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/25500_chipotle_ranch_chicken_stacker_640x650.jpg"
           }
         },
         {
@@ -5796,7 +6143,8 @@
             "name": "Steak Garlic Nacho Fries",
             "productCode": "23891",
             "variantCode": "23891",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/23891_steak_garlic_nacho_fries_640x650.jpg"
           }
         },
         {
@@ -5808,7 +6156,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
           }
         },
         {
@@ -5817,18 +6166,21 @@
           "name": "Chips and Nacho Supreme Dip",
           "quantity": 1,
           "bundleCode": "25509",
+          "imageUrl": "https://www.tacobell.com/images/25509_chips_and_nacho_supreme_dip_new_640x650.jpg",
           "choices": [
             {
               "name": "Chips",
               "productCode": "25507",
               "variantCode": "25507",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/25507_chips_640x650.jpg"
             },
             {
               "name": "Supreme Dip",
               "productCode": "25508",
               "variantCode": "25508",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/25508_supreme_dip_new_640x650.jpg"
             }
           ]
         }
@@ -5896,7 +6248,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
           }
         },
         {
@@ -5905,30 +6258,35 @@
           "name": "Build Your Own Luxe Cravings Box",
           "quantity": 1,
           "bundleCode": "23551",
+          "imageUrl": "https://www.tacobell.com/images/23550_build_your_own_luxe_cravings_box_640x650.jpg",
           "choices": [
             {
               "name": "Cheese Quesadilla",
               "productCode": "22320",
               "variantCode": "22320",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg"
             },
             {
               "name": "Soft Taco",
               "productCode": "22110",
               "variantCode": "22110",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg"
             },
             {
               "name": "MTN DEW® Baja Blast®",
               "productCode": "1027Main",
               "variantCode": "1026",
-              "variantName": "Medium MTN DEW® Baja Blast®"
+              "variantName": "Medium MTN DEW® Baja Blast®",
+              "imageUrl": "https://www.tacobell.com/images/1027_mountain_dew_baja_blast_640x650.jpg"
             }
           ]
         }
@@ -5976,7 +6334,8 @@
             "name": "Breakfast Quesadilla Sausage",
             "productCode": "30152",
             "variantCode": "30152",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/30152_breakfast_quesadilla_sausage_640x650.jpg"
           }
         },
         {
@@ -5988,7 +6347,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
           }
         }
       ],
@@ -6035,7 +6395,8 @@
             "name": "Double Stacked Taco",
             "productCode": "26018",
             "variantCode": "26018",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/26018_new_double_stacked_taco_640x650.jpg"
           }
         },
         {
@@ -6047,7 +6408,8 @@
             "name": "Diablo Sauce Packet",
             "productCode": "22765",
             "variantCode": "22765",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22765_diablo_sauce_packet_640x650.jpg"
           }
         },
         {
@@ -6059,7 +6421,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
           }
         },
         {
@@ -6068,18 +6431,21 @@
           "name": "Chips and Nacho Supreme Dip",
           "quantity": 1,
           "bundleCode": "25509",
+          "imageUrl": "https://www.tacobell.com/images/25509_chips_and_nacho_supreme_dip_new_640x650.jpg",
           "choices": [
             {
               "name": "Chips",
               "productCode": "25507",
               "variantCode": "25507",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/25507_chips_640x650.jpg"
             },
             {
               "name": "Supreme Dip",
               "productCode": "25508",
               "variantCode": "25508",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/25508_supreme_dip_new_640x650.jpg"
             }
           ]
         },
@@ -6089,30 +6455,35 @@
           "name": "Build Your Own Luxe Cravings Box",
           "quantity": 1,
           "bundleCode": "23551",
+          "imageUrl": "https://www.tacobell.com/images/23550_build_your_own_luxe_cravings_box_640x650.jpg",
           "choices": [
             {
               "name": "Cheese Quesadilla",
               "productCode": "22320",
               "variantCode": "22320",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg"
             },
             {
               "name": "Bean Burrito",
               "productCode": "22200",
               "variantCode": "22200",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22200_bean_burrito_640x650.jpg"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg"
             },
             {
               "name": "MTN DEW® Baja Blast®",
               "productCode": "1027Main",
               "variantCode": "1026",
-              "variantName": "Medium MTN DEW® Baja Blast®"
+              "variantName": "Medium MTN DEW® Baja Blast®",
+              "imageUrl": "https://www.tacobell.com/images/1027_mountain_dew_baja_blast_640x650.jpg"
             }
           ]
         }
@@ -6160,7 +6531,8 @@
             "name": "Avocado Ranch Crispy Chicken Soft Taco",
             "productCode": "29015",
             "variantCode": "29015",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/29015_avocado_ranch_crispy_chicken_taco_640x650.jpg"
           }
         },
         {
@@ -6172,7 +6544,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
           }
         },
         {
@@ -6181,30 +6554,35 @@
           "name": "Build Your Own Luxe Cravings Box",
           "quantity": 1,
           "bundleCode": "23551",
+          "imageUrl": "https://www.tacobell.com/images/23550_build_your_own_luxe_cravings_box_640x650.jpg",
           "choices": [
             {
               "name": "Cheese Quesadilla",
               "productCode": "22320",
               "variantCode": "22320",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg"
             },
             {
               "name": "Soft Taco",
               "productCode": "22110",
               "variantCode": "22110",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg"
             },
             {
               "name": "MTN DEW® Baja Blast®",
               "productCode": "1027Main",
               "variantCode": "1026",
-              "variantName": "Medium MTN DEW® Baja Blast®"
+              "variantName": "Medium MTN DEW® Baja Blast®",
+              "imageUrl": "https://www.tacobell.com/images/1027_mountain_dew_baja_blast_640x650.jpg"
             }
           ]
         }
@@ -6252,7 +6630,8 @@
             "name": "Crunchwrap Supreme®",
             "productCode": "22362",
             "variantCode": "22362",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22362_crunchwrap_supreme_640x650.jpg"
           }
         },
         {
@@ -6264,7 +6643,8 @@
             "name": "Steak & Poblano Rolled Quesadilla",
             "productCode": "29058",
             "variantCode": "29058",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/29058_steak_&_poblano_rolled_quesadilla_640x650.jpg"
           }
         },
         {
@@ -6276,7 +6656,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
           }
         },
         {
@@ -6288,7 +6669,8 @@
             "name": "Diablo Sauce Packet",
             "productCode": "22765",
             "variantCode": "22765",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22765_diablo_sauce_packet_640x650.jpg"
           }
         }
       ],
@@ -6335,7 +6717,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
           }
         },
         {
@@ -6344,18 +6727,21 @@
           "name": "Steak Cheesy Dipping Burritos",
           "quantity": 1,
           "bundleCode": "23518",
+          "imageUrl": "https://www.tacobell.com/images/23518_steak_cheesy_dipping_burritos_640x650.jpg",
           "choices": [
             {
               "name": "Steak Cheesy Dipping Burritos",
               "productCode": "23516",
               "variantCode": "23516",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/23516_steak_cheesy_dipping_burrito_640x650.jpg"
             },
             {
               "name": "Creamy Garlic Sauce",
               "productCode": "4376",
               "variantCode": "4376",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/4376_garlic_ranch_sauce_new_640x650.jpg"
             }
           ]
         },
@@ -6365,30 +6751,35 @@
           "name": "Build Your Own Luxe Cravings Box",
           "quantity": 1,
           "bundleCode": "23551",
+          "imageUrl": "https://www.tacobell.com/images/23550_build_your_own_luxe_cravings_box_640x650.jpg",
           "choices": [
             {
               "name": "Cheese Quesadilla",
               "productCode": "22320",
               "variantCode": "22320",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg"
             },
             {
               "name": "Soft Taco",
               "productCode": "22110",
               "variantCode": "22110",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg"
             },
             {
               "name": "Mountain Dew Baja Midnight™",
               "productCode": "3782Main",
               "variantCode": "3781",
-              "variantName": "Medium Mountain Dew Baja Midnight™"
+              "variantName": "Medium Mountain Dew Baja Midnight™",
+              "imageUrl": "https://www.tacobell.com/images/3782_mtn_dew_baja_blast_midnight_640x650.jpg"
             }
           ]
         }
@@ -6436,7 +6827,8 @@
             "name": "Steak & Poblano Rolled Quesadilla",
             "productCode": "29058",
             "variantCode": "29058",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/29058_steak_&_poblano_rolled_quesadilla_640x650.jpg"
           }
         },
         {
@@ -6448,7 +6840,8 @@
             "name": "Fire Sauce Packet",
             "productCode": "22759",
             "variantCode": "22759",
-            "variantName": null
+            "variantName": null,
+            "imageUrl": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
           }
         },
         {
@@ -6457,30 +6850,35 @@
           "name": "Build Your Own Luxe Cravings Box",
           "quantity": 1,
           "bundleCode": "23551",
+          "imageUrl": "https://www.tacobell.com/images/23550_build_your_own_luxe_cravings_box_640x650.jpg",
           "choices": [
             {
               "name": "Cheese Quesadilla",
               "productCode": "22320",
               "variantCode": "22320",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg"
             },
             {
               "name": "Soft Taco",
               "productCode": "22110",
               "variantCode": "22110",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg"
             },
             {
               "name": "Chips and Nacho Cheese Sauce",
               "productCode": "22500",
               "variantCode": "22500",
-              "variantName": null
+              "variantName": null,
+              "imageUrl": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg"
             },
             {
               "name": "MTN DEW® Baja Blast®",
               "productCode": "1027Main",
               "variantCode": "1026",
-              "variantName": "Medium MTN DEW® Baja Blast®"
+              "variantName": "Medium MTN DEW® Baja Blast®",
+              "imageUrl": "https://www.tacobell.com/images/1027_mountain_dew_baja_blast_640x650.jpg"
             }
           ]
         }
