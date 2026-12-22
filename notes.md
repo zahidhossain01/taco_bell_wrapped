@@ -121,3 +121,21 @@ Newest: 2026-12-19T19:43:41.940000-08:00
 Oldest: 2025-12-26T17:58:58.690000-08:00
 
 Inferred schema from 59 orders -> schema\orders.schema.json
+
+
+
+AI created `index.html` and updated `schema/infer_schema.py`.
+
+`index.html` fetches `2026_orders_normalized.json` and shows:
+- **Statistics:**
+  - Total spent and order count.
+  - Item counts grouped by product name. Bundle choices count toward their product names.
+  - A separate sauce-packet table.
+  - A bundles table.
+  - Stores with order counts.
+  - Loyalty points earned, burned and average per order.
+- **Orders:** newest first. Each one shows date and time, total, store, and the item list (with bundle contents indented).
+
+`infer_schema.py` now takes optional input and output paths. To create the schema for the normalized data, run `python schema/infer_schema.py 2026_orders_normalized.json schema/normalized.schema.json`. The comment at the top of the page's script lists the fields it uses. I didn't add runtime validation to the page.
+
+To view the page, `fetch()` needs a web server. Run `python -m http.server 8000` and open `http://localhost:8000/index.html`.
