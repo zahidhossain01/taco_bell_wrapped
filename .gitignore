@@ -1,3 +1,5 @@
 venv/
 *.har
 session.cookies.pkl
+session.cookies.json
+.acccheckpointignore

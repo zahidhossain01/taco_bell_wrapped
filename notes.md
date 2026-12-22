@@ -93,3 +93,10 @@ Let me first start with seeing if I can trigger OTP and fetch my user info
 actually let me first test saving cookies
 https://httpbin.org/
 GET https://httpbin.org/cookies
+
+---------------------------------------
+hitting 403 unauthorized, even for the yum login form page
+
+try out Scrapling?
+
+to trust windows certs: pip install pip-system-certs

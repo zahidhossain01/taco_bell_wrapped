@@ -1,0 +1,3789 @@
+{
+  "edges": [
+    {
+      "cursor": "ImNjZGFiYjc4LTZiMTktNDM1ZC05ZmI3LTYwZDc1MmE5OTE0NiI=",
+      "node": {
+        "__typename": "CustomerOrder",
+        "orderId": "ccdabb78-6b19-435d-9fb7-60d752a99146",
+        "orderNumber": "669749015",
+        "orderTime": "2026-07-08T04:49:03.972Z",
+        "orderType": "ECOMMERCE",
+        "status": "CLOSED",
+        "authorizedLoyaltyMetrics": {
+          "points": {
+            "burned": 0,
+            "earned": 70,
+            "earnedSources": [
+              { "title": "Base", "value": "63", "rawValue": 63.9 },
+              { "title": "Bonus", "value": "6", "rawValue": 6.39 },
+              { "title": "Bonus", "value": "0", "rawValue": 0 }
+            ]
+          }
+        },
+        "total": { "amount": 703, "currencyCode": "USD" },
+        "lineItems": [
+          {
+            "__typename": "OrderBundleLineItem",
+            "quantity": 1,
+            "name": "Build Your Own Luxe Cravings Box",
+            "lineItemId": "116eaf7b-f07a-4d1f-bad3-6124877c4b19",
+            "orderConfiguredBundle": {
+              "orderBundle": {
+                "bundleCode": "23551",
+                "name": "Build Your Own Luxe Cravings Box",
+                "primaryImage": {
+                  "alt": "Build Your Own Luxe Cravings Box",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/23551_build_your_own_luxe_box_new_640x650.jpg"
+                }
+              },
+              "orderConfiguredChoices": [
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Cheese Quesadilla",
+                    "orderProduct": {
+                      "productCode": "22320",
+                      "primaryImage": {
+                        "alt": "Cheese Quesadilla",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22320",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Cheese Quesadilla",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Soft Taco",
+                    "orderProduct": {
+                      "productCode": "22110",
+                      "primaryImage": {
+                        "alt": "Soft Taco",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22110",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Soft Taco",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Chips and Nacho Cheese Sauce",
+                    "orderProduct": {
+                      "productCode": "22500",
+                      "primaryImage": {
+                        "alt": "Chips and Nacho Cheese Sauce",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22500",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Chips and Nacho Cheese Sauce",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "MTN DEW® Baja Blast™ Zero Sugar",
+                    "orderProduct": {
+                      "productCode": "1110Main",
+                      "primaryImage": {
+                        "alt": "MTN DEW® Baja Blast™ Zero Sugar",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "1109",
+                      "name": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+                      "primaryImage": {
+                        "url": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_640x650.jpg",
+                        "alt": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+                        "primary": true
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 10,
+            "name": "Fire Sauce Packet",
+            "lineItemId": "f8143b40-142d-407e-b1db-2db5c3552df2",
+            "orderConfiguredProduct": {
+              "name": "Fire Sauce Packet",
+              "orderProduct": {
+                "productCode": "22759",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "22759",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 2,
+            "name": "Diablo Sauce Packet",
+            "lineItemId": "c5b2a3da-c115-43df-bad3-5d9feb615626",
+            "orderConfiguredProduct": {
+              "name": "Diablo Sauce Packet",
+              "orderProduct": {
+                "productCode": "22765",
+                "primaryImage": {
+                  "alt": "Diablo Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22765_diablo_sauce_packet_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "22765",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Diablo Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22765_diablo_sauce_packet_640x650.jpg"
+                }
+              }
+            }
+          }
+        ],
+        "inStoreOrderId": "906373",
+        "orderStore": {
+          "storeNumber": "004445",
+          "timezone": "America/Los_Angeles",
+          "autoCheckIn": false,
+          "address": {
+            "address1": "774 S Main St",
+            "address2": null,
+            "city": "Milpitas",
+            "countryCode": "US",
+            "phone": "+14082633274",
+            "postalCode": "95035",
+            "state": "CA"
+          }
+        },
+        "occasion": "DRIVE_THRU",
+        "refunds": []
+      }
+    },
+    {
+      "cursor": "IjFkOGI1M2NjLTU3ZmMtNDVmNy1hMWFlLTFjOTUyNTlkNGNkNSI=",
+      "node": {
+        "__typename": "CustomerOrder",
+        "orderId": "1d8b53cc-57fc-45f7-a1ae-1c95259d4cd5",
+        "orderNumber": "570106410",
+        "orderTime": "2026-04-11T20:49:13.081Z",
+        "orderType": "ECOMMERCE",
+        "status": "CLOSED",
+        "authorizedLoyaltyMetrics": {
+          "points": {
+            "burned": 0,
+            "earned": 103,
+            "earnedSources": [
+              { "title": "Base", "value": "93", "rawValue": 93.9 },
+              { "title": "Bonus", "value": "9", "rawValue": 9.39 },
+              { "title": "Bonus", "value": "0", "rawValue": 0 }
+            ]
+          }
+        },
+        "total": { "amount": 1027, "currencyCode": "USD" },
+        "lineItems": [
+          {
+            "__typename": "OrderBundleLineItem",
+            "quantity": 1,
+            "name": "Build Your Own Luxe Cravings Box",
+            "lineItemId": "bb27e5b3-afad-4711-987e-79713537a827",
+            "orderConfiguredBundle": {
+              "orderBundle": {
+                "bundleCode": "23551",
+                "name": "Build Your Own Luxe Cravings Box",
+                "primaryImage": {
+                  "alt": "Build Your Own Luxe Cravings Box",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/23551_build_your_own_luxe_box_new_640x650.jpg"
+                }
+              },
+              "orderConfiguredChoices": [
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Cheese Quesadilla",
+                    "orderProduct": {
+                      "productCode": "22320",
+                      "primaryImage": {
+                        "alt": "Cheese Quesadilla",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22320",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Cheese Quesadilla",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Soft Taco",
+                    "orderProduct": {
+                      "productCode": "22110",
+                      "primaryImage": {
+                        "alt": "Soft Taco",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22110",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Soft Taco",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Chips and Nacho Cheese Sauce",
+                    "orderProduct": {
+                      "productCode": "22500",
+                      "primaryImage": {
+                        "alt": "Chips and Nacho Cheese Sauce",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22500",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Chips and Nacho Cheese Sauce",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "MTN DEW® Baja Blast®",
+                    "orderProduct": {
+                      "productCode": "1027Main",
+                      "primaryImage": {
+                        "alt": "MTN DEW® Baja Blast®",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/1027_mountain_dew_baja_blast_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "1026",
+                      "name": "Medium MTN DEW® Baja Blast®",
+                      "primaryImage": {
+                        "url": "https://www.tacobell.com/images/1027_mountain_dew_baja_blast_640x650.jpg",
+                        "alt": "Medium MTN DEW® Baja Blast®",
+                        "primary": true
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 6,
+            "name": "Fire Sauce Packet",
+            "lineItemId": "ef035c11-f679-4c54-bdc9-19cd5c2d2815",
+            "orderConfiguredProduct": {
+              "name": "Fire Sauce Packet",
+              "orderProduct": {
+                "productCode": "22759",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "22759",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 2,
+            "name": "Diablo Sauce Packet",
+            "lineItemId": "151b0a47-42f0-4d82-b321-f4d6ae5bd7d0",
+            "orderConfiguredProduct": {
+              "name": "Diablo Sauce Packet",
+              "orderProduct": {
+                "productCode": "22765",
+                "primaryImage": {
+                  "alt": "Diablo Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22765_diablo_sauce_packet_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "22765",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Diablo Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22765_diablo_sauce_packet_640x650.jpg"
+                }
+              }
+            }
+          }
+        ],
+        "inStoreOrderId": "990566",
+        "orderStore": {
+          "storeNumber": "004445",
+          "timezone": "America/Los_Angeles",
+          "autoCheckIn": false,
+          "address": {
+            "address1": "774 S Main St",
+            "address2": null,
+            "city": "Milpitas",
+            "countryCode": "US",
+            "phone": "+14082633274",
+            "postalCode": "95035",
+            "state": "CA"
+          }
+        },
+        "occasion": "DRIVE_THRU",
+        "refunds": []
+      }
+    },
+    {
+      "cursor": "IjdiMGYwOGNhLTY3NWItNDRhOC05NjE3LTM1ZjViYzdjNGUwNyI=",
+      "node": {
+        "__typename": "CustomerOrder",
+        "orderId": "7b0f08ca-675b-44a8-9617-35f5bc7c4e07",
+        "orderNumber": "561344854",
+        "orderTime": "2026-04-02T01:55:56.993Z",
+        "orderType": "ECOMMERCE",
+        "status": "CLOSED",
+        "authorizedLoyaltyMetrics": {
+          "points": {
+            "burned": 0,
+            "earned": 135,
+            "earnedSources": [
+              { "title": "Base", "value": "122", "rawValue": 122.7 },
+              { "title": "Bonus", "value": "12", "rawValue": 12.27 },
+              { "title": "Bonus", "value": "0", "rawValue": 0 }
+            ]
+          }
+        },
+        "total": { "amount": 1342, "currencyCode": "USD" },
+        "lineItems": [
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 1,
+            "name": "Veggie Mexican Pizza",
+            "lineItemId": "953e650b-8f20-4008-9076-5379259fbe98",
+            "orderConfiguredProduct": {
+              "name": "Veggie Mexican Pizza",
+              "orderProduct": {
+                "productCode": "23326",
+                "primaryImage": {
+                  "alt": "Veggie Mexican Pizza",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/23326_veggie_mexican_pizza_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "23326",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Veggie Mexican Pizza",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/23326_veggie_mexican_pizza_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 1,
+            "name": "Creamy Chipotle Crispy Chicken Crunchwrap Slider",
+            "lineItemId": "a20dcc0b-828f-4e91-bb7c-fe34e3e96b4f",
+            "orderConfiguredProduct": {
+              "name": "Creamy Chipotle Crispy Chicken Crunchwrap Slider",
+              "orderProduct": {
+                "productCode": "23793",
+                "primaryImage": {
+                  "alt": "Creamy Chipotle Crispy Chicken Crunchwrap Slider",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/23793_creamy_chipotle_crispy_chicken_crunchwrap_slider_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "23793",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Creamy Chipotle Crispy Chicken Crunchwrap Slider",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/23793_creamy_chipotle_crispy_chicken_crunchwrap_slider_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 1,
+            "name": "Soft Taco",
+            "lineItemId": "6421148b-65b0-4650-9bce-9ee596945e4e",
+            "orderConfiguredProduct": {
+              "name": "Soft Taco",
+              "orderProduct": {
+                "productCode": "22110",
+                "primaryImage": {
+                  "alt": "Soft Taco",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "22110",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Soft Taco",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 10,
+            "name": "Fire Sauce Packet",
+            "lineItemId": "c4afe183-7f18-4d1c-94d7-a8be9c8c4b4a",
+            "orderConfiguredProduct": {
+              "name": "Fire Sauce Packet",
+              "orderProduct": {
+                "productCode": "22759",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "22759",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderBundleLineItem",
+            "quantity": 1,
+            "name": "Chips and Nacho Supreme Dip",
+            "lineItemId": "53f00c3a-8caf-473f-bb2f-e3ebed9fe8bb",
+            "orderConfiguredBundle": {
+              "orderBundle": {
+                "bundleCode": "25509",
+                "name": "Chips and Nacho Supreme Dip",
+                "primaryImage": {
+                  "alt": "Chips and Nacho Supreme Dip",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/25509_chips_and_nacho_supreme_dip_new_640x650.jpg"
+                }
+              },
+              "orderConfiguredChoices": [
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Chips",
+                    "orderProduct": {
+                      "productCode": "25507",
+                      "primaryImage": {
+                        "alt": "Chips",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/25507_chips_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "25507",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Chips",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/25507_chips_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Supreme Dip",
+                    "orderProduct": {
+                      "productCode": "25508",
+                      "primaryImage": {
+                        "alt": "Supreme Dip",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/25508_supreme_dip_new_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "25508",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Supreme Dip",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/25508_supreme_dip_new_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "inStoreOrderId": "989345",
+        "orderStore": {
+          "storeNumber": "004445",
+          "timezone": "America/Los_Angeles",
+          "autoCheckIn": false,
+          "address": {
+            "address1": "774 S Main St",
+            "address2": null,
+            "city": "Milpitas",
+            "countryCode": "US",
+            "phone": "+14082633274",
+            "postalCode": "95035",
+            "state": "CA"
+          }
+        },
+        "occasion": "DRIVE_THRU",
+        "refunds": []
+      }
+    },
+    {
+      "cursor": "IjE4Mjk4NWM2LTc2ZjktNDk0MS05Y2M4LThjNDBjMzhkMzRkMSI=",
+      "node": {
+        "__typename": "CustomerOrder",
+        "orderId": "182985c6-76f9-4941-9cc8-8c40c38d34d1",
+        "orderNumber": "559506352",
+        "orderTime": "2026-03-31T02:03:46.813Z",
+        "orderType": "ECOMMERCE",
+        "status": "CLOSED",
+        "authorizedLoyaltyMetrics": {
+          "points": {
+            "burned": 0,
+            "earned": 103,
+            "earnedSources": [
+              { "title": "Base", "value": "93", "rawValue": 93.9 },
+              { "title": "Bonus", "value": "9", "rawValue": 9.39 },
+              { "title": "Bonus", "value": "0", "rawValue": 0 }
+            ]
+          }
+        },
+        "total": { "amount": 1027, "currencyCode": "USD" },
+        "lineItems": [
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 1,
+            "name": "Soft Taco",
+            "lineItemId": "6b07824f-d177-49b4-930e-5874a328aa9f",
+            "orderConfiguredProduct": {
+              "name": "Soft Taco",
+              "orderProduct": {
+                "productCode": "22110",
+                "primaryImage": {
+                  "alt": "Soft Taco",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "22110",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Soft Taco",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 6,
+            "name": "Fire Sauce Packet",
+            "lineItemId": "c3565ff1-43c1-4b4a-80c3-5041745e034a",
+            "orderConfiguredProduct": {
+              "name": "Fire Sauce Packet",
+              "orderProduct": {
+                "productCode": "22759",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "22759",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderBundleLineItem",
+            "quantity": 1,
+            "name": "Build Your Own Luxe Cravings Box",
+            "lineItemId": "3e16df6b-c1c1-4ec6-a270-e373b5a23fdf",
+            "orderConfiguredBundle": {
+              "orderBundle": {
+                "bundleCode": "23551",
+                "name": "Build Your Own Luxe Cravings Box",
+                "primaryImage": {
+                  "alt": "Build Your Own Luxe Cravings Box",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/23550_build_your_own_luxe_cravings_box_640x650.jpg"
+                }
+              },
+              "orderConfiguredChoices": [
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Cheese Quesadilla",
+                    "orderProduct": {
+                      "productCode": "22320",
+                      "primaryImage": {
+                        "alt": "Cheese Quesadilla",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22320",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Cheese Quesadilla",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Bean Burrito",
+                    "orderProduct": {
+                      "productCode": "22200",
+                      "primaryImage": {
+                        "alt": "Bean Burrito",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22200_bean_burrito_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22200",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Bean Burrito",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22200_bean_burrito_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Chips and Nacho Cheese Sauce",
+                    "orderProduct": {
+                      "productCode": "22500",
+                      "primaryImage": {
+                        "alt": "Chips and Nacho Cheese Sauce",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22500",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Chips and Nacho Cheese Sauce",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "MTN DEW® Baja Blast™ Zero Sugar",
+                    "orderProduct": {
+                      "productCode": "1110Main",
+                      "primaryImage": {
+                        "alt": "MTN DEW® Baja Blast™ Zero Sugar",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "1109",
+                      "name": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+                      "primaryImage": {
+                        "url": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_640x650.jpg",
+                        "alt": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+                        "primary": true
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "inStoreOrderId": "989076",
+        "orderStore": {
+          "storeNumber": "004445",
+          "timezone": "America/Los_Angeles",
+          "autoCheckIn": false,
+          "address": {
+            "address1": "774 S Main St",
+            "address2": null,
+            "city": "Milpitas",
+            "countryCode": "US",
+            "phone": "+14082633274",
+            "postalCode": "95035",
+            "state": "CA"
+          }
+        },
+        "occasion": "DRIVE_THRU",
+        "refunds": []
+      }
+    },
+    {
+      "cursor": "ImRlMGEyODMwLTY5MzEtNDAyYy1iNzU4LWMyMWZkMjVjZTA1OSI=",
+      "node": {
+        "__typename": "CustomerOrder",
+        "orderId": "de0a2830-6931-402c-b758-c21fd25ce059",
+        "orderNumber": "550704084",
+        "orderTime": "2026-03-21T07:34:19.787Z",
+        "orderType": "ECOMMERCE",
+        "status": "CLOSED",
+        "authorizedLoyaltyMetrics": {
+          "points": {
+            "burned": 0,
+            "earned": 361,
+            "earnedSources": [
+              { "title": "Base", "value": "327", "rawValue": 327.8 },
+              { "title": "Bonus", "value": "32", "rawValue": 32.78 },
+              { "title": "Bonus", "value": "0", "rawValue": 0 }
+            ]
+          }
+        },
+        "total": { "amount": 3577, "currencyCode": "USD" },
+        "lineItems": [
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 1,
+            "name": "Mexican Pizza",
+            "lineItemId": "2f90e9f0-20d2-4487-b829-b392b251839c",
+            "orderConfiguredProduct": {
+              "name": "Mexican Pizza",
+              "orderProduct": {
+                "productCode": "22303",
+                "primaryImage": {
+                  "alt": "Mexican Pizza",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22303_mexican_pizza_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "22303",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Mexican Pizza",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22303_mexican_pizza_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 1,
+            "name": "Nacho Cheese Doritos® Locos Tacos",
+            "lineItemId": "009658c5-785c-48cd-b2b6-0d8b9eacf3c8",
+            "orderConfiguredProduct": {
+              "name": "Nacho Cheese Doritos® Locos Tacos",
+              "orderProduct": {
+                "productCode": "22172",
+                "primaryImage": {
+                  "alt": "Nacho Cheese Doritos® Locos Tacos",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22172_nacho_cheese_doritos_locos_tacos_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "22172",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Nacho Cheese Doritos® Locos Tacos",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22172_nacho_cheese_doritos_locos_tacos_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderBundleLineItem",
+            "quantity": 1,
+            "name": "Supreme Luxe Box",
+            "lineItemId": "1bcc969a-1afe-4a48-abca-6eba6f9fc6f5",
+            "orderConfiguredBundle": {
+              "orderBundle": {
+                "bundleCode": "27276",
+                "name": "Supreme Luxe Box",
+                "primaryImage": {
+                  "alt": "Supreme Luxe Box",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/27276_supreme_luxe_box_640x650.jpg"
+                }
+              },
+              "orderConfiguredChoices": [
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Dr Pepper®",
+                    "orderProduct": {
+                      "productCode": "1017Main",
+                      "primaryImage": {
+                        "alt": "Dr Pepper®",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/1017_dr_pepper_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "1016",
+                      "name": "Medium Dr Pepper®",
+                      "primaryImage": {
+                        "url": "https://www.tacobell.com/images/1017_dr_pepper_640x650.jpg",
+                        "alt": "Medium Dr Pepper®",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Black Bean Chalupa Supreme",
+                    "orderProduct": {
+                      "productCode": "23153",
+                      "primaryImage": {
+                        "alt": "Black Bean Chalupa Supreme",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/23153_black_bean_chalupa_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "23153",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Black Bean Chalupa Supreme",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/23153_black_bean_chalupa_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Beefy 5-Layer Burrito",
+                    "orderProduct": {
+                      "productCode": "22167",
+                      "primaryImage": {
+                        "alt": "Beefy 5-Layer Burrito",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22167_beefy_5_layer_burrito_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22167",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Beefy 5-Layer Burrito",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22167_beefy_5_layer_burrito_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Crunchy Taco",
+                    "orderProduct": {
+                      "productCode": "22100",
+                      "primaryImage": {
+                        "alt": "Crunchy Taco",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22100_crunchy_taco_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22100",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Crunchy Taco",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22100_crunchy_taco_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Chips and Nacho Cheese Sauce",
+                    "orderProduct": {
+                      "productCode": "22500",
+                      "primaryImage": {
+                        "alt": "Chips and Nacho Cheese Sauce",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22500",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Chips and Nacho Cheese Sauce",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "__typename": "OrderBundleLineItem",
+            "quantity": 1,
+            "name": "Supreme Luxe Box",
+            "lineItemId": "e3666deb-0aa7-43e8-9ee0-3f57c293194a",
+            "orderConfiguredBundle": {
+              "orderBundle": {
+                "bundleCode": "27276",
+                "name": "Supreme Luxe Box",
+                "primaryImage": {
+                  "alt": "Supreme Luxe Box",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/27276_supreme_luxe_box_640x650.jpg"
+                }
+              },
+              "orderConfiguredChoices": [
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Brisk® Mango Fiesta",
+                    "orderProduct": {
+                      "productCode": "1219Main",
+                      "primaryImage": {
+                        "alt": "Brisk® Mango Fiesta",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/1219_brisk_mango_fiesta_new_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "1218",
+                      "name": "Medium Brisk® Mango Fiesta",
+                      "primaryImage": {
+                        "url": "https://www.tacobell.com/images/1219_brisk_mango_fiesta_new_640x650.jpg",
+                        "alt": "Medium Brisk® Mango Fiesta",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Chalupa Supreme - Chicken",
+                    "orderProduct": {
+                      "productCode": "22852",
+                      "primaryImage": {
+                        "alt": "Chalupa Supreme - Chicken",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22852_chicken_chalupa_supreme_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22852",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Chalupa Supreme - Chicken",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22852_chicken_chalupa_supreme_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Beefy 5-Layer Burrito",
+                    "orderProduct": {
+                      "productCode": "22167",
+                      "primaryImage": {
+                        "alt": "Beefy 5-Layer Burrito",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22167_beefy_5_layer_burrito_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22167",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Beefy 5-Layer Burrito",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22167_beefy_5_layer_burrito_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Crunchy Taco",
+                    "orderProduct": {
+                      "productCode": "22100",
+                      "primaryImage": {
+                        "alt": "Crunchy Taco",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22100_crunchy_taco_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22100",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Crunchy Taco",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22100_crunchy_taco_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Cinnamon Twists",
+                    "orderProduct": {
+                      "productCode": "22525",
+                      "primaryImage": {
+                        "alt": "Cinnamon Twists",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22525_cinnamon_twists_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22525",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Cinnamon Twists",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22525_cinnamon_twists_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "__typename": "OrderBundleLineItem",
+            "quantity": 1,
+            "name": "Supreme Luxe Box",
+            "lineItemId": "decd4561-d9e6-48d2-81df-318469caf804",
+            "orderConfiguredBundle": {
+              "orderBundle": {
+                "bundleCode": "27276",
+                "name": "Supreme Luxe Box",
+                "primaryImage": {
+                  "alt": "Supreme Luxe Box",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/27276_supreme_luxe_box_640x650.jpg"
+                }
+              },
+              "orderConfiguredChoices": [
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Pepsi® Zero Sugar",
+                    "orderProduct": {
+                      "productCode": "1107Main",
+                      "primaryImage": {
+                        "alt": "Pepsi® Zero Sugar",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/1107_pepsi_zero_sugar_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "1106",
+                      "name": "Medium Pepsi® Zero Sugar",
+                      "primaryImage": {
+                        "url": "https://www.tacobell.com/images/1107_pepsi_zero_sugar_640x650.jpg",
+                        "alt": "Medium Pepsi® Zero Sugar",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Chalupa Supreme - Chicken",
+                    "orderProduct": {
+                      "productCode": "22852",
+                      "primaryImage": {
+                        "alt": "Chalupa Supreme - Chicken",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22852_chicken_chalupa_supreme_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22852",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Chalupa Supreme - Chicken",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22852_chicken_chalupa_supreme_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Beefy 5-Layer Burrito",
+                    "orderProduct": {
+                      "productCode": "22167",
+                      "primaryImage": {
+                        "alt": "Beefy 5-Layer Burrito",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22167_beefy_5_layer_burrito_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22167",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Beefy 5-Layer Burrito",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22167_beefy_5_layer_burrito_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Crunchy Taco",
+                    "orderProduct": {
+                      "productCode": "22100",
+                      "primaryImage": {
+                        "alt": "Crunchy Taco",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22100_crunchy_taco_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22100",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Crunchy Taco",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22100_crunchy_taco_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Cinnamon Twists",
+                    "orderProduct": {
+                      "productCode": "22525",
+                      "primaryImage": {
+                        "alt": "Cinnamon Twists",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22525_cinnamon_twists_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22525",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Cinnamon Twists",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22525_cinnamon_twists_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "inStoreOrderId": "909762",
+        "orderStore": {
+          "storeNumber": "028834",
+          "timezone": "America/Los_Angeles",
+          "autoCheckIn": false,
+          "address": {
+            "address1": "991 W El Camino Real",
+            "address2": null,
+            "city": "Sunnyvale",
+            "countryCode": "US",
+            "phone": "+14087394645",
+            "postalCode": "94087",
+            "state": "CA"
+          }
+        },
+        "occasion": "DRIVE_THRU",
+        "refunds": []
+      }
+    },
+    {
+      "cursor": "IjQ0N2Q0OTliLWIzNDUtNDc0MC1hOTQxLWI1Y2IwM2Q2ZDU3NiI=",
+      "node": {
+        "__typename": "CustomerOrder",
+        "orderId": "447d499b-b345-4740-a941-b5cb03d6d576",
+        "orderNumber": "545125985",
+        "orderTime": "2026-03-15T02:05:19.683Z",
+        "orderType": "ECOMMERCE",
+        "status": "CLOSED",
+        "authorizedLoyaltyMetrics": {
+          "points": {
+            "burned": 0,
+            "earned": 103,
+            "earnedSources": [
+              { "title": "Base", "value": "93", "rawValue": 93.9 },
+              { "title": "Bonus", "value": "9", "rawValue": 9.39 },
+              { "title": "Bonus", "value": "0", "rawValue": 0 }
+            ]
+          }
+        },
+        "total": { "amount": 1027, "currencyCode": "USD" },
+        "lineItems": [
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 6,
+            "name": "Fire Sauce Packet",
+            "lineItemId": "06501c01-93fc-4218-8f94-cbb31cabaca3",
+            "orderConfiguredProduct": {
+              "name": "Fire Sauce Packet",
+              "orderProduct": {
+                "productCode": "22759",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "22759",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderBundleLineItem",
+            "quantity": 1,
+            "name": "Build Your Own Luxe Cravings Box",
+            "lineItemId": "b63fe4cf-526a-4e48-9b73-8d6d6deca56f",
+            "orderConfiguredBundle": {
+              "orderBundle": {
+                "bundleCode": "23551",
+                "name": "Build Your Own Luxe Cravings Box",
+                "primaryImage": {
+                  "alt": "Build Your Own Luxe Cravings Box",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/23550_build_your_own_luxe_cravings_box_640x650.jpg"
+                }
+              },
+              "orderConfiguredChoices": [
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Cheese Quesadilla",
+                    "orderProduct": {
+                      "productCode": "22320",
+                      "primaryImage": {
+                        "alt": "Cheese Quesadilla",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22320",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Cheese Quesadilla",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Soft Taco",
+                    "orderProduct": {
+                      "productCode": "22110",
+                      "primaryImage": {
+                        "alt": "Soft Taco",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22110",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Soft Taco",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Chips and Nacho Cheese Sauce",
+                    "orderProduct": {
+                      "productCode": "22500",
+                      "primaryImage": {
+                        "alt": "Chips and Nacho Cheese Sauce",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22500",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Chips and Nacho Cheese Sauce",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "MTN DEW® Baja Blast™ Zero Sugar",
+                    "orderProduct": {
+                      "productCode": "1110Main",
+                      "primaryImage": {
+                        "alt": "MTN DEW® Baja Blast™ Zero Sugar",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "1109",
+                      "name": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+                      "primaryImage": {
+                        "url": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_640x650.jpg",
+                        "alt": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+                        "primary": true
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "inStoreOrderId": "986971",
+        "orderStore": {
+          "storeNumber": "004445",
+          "timezone": "America/Los_Angeles",
+          "autoCheckIn": false,
+          "address": {
+            "address1": "774 S Main St",
+            "address2": null,
+            "city": "Milpitas",
+            "countryCode": "US",
+            "phone": "+14082633274",
+            "postalCode": "95035",
+            "state": "CA"
+          }
+        },
+        "occasion": "DRIVE_THRU",
+        "refunds": []
+      }
+    },
+    {
+      "cursor": "ImJjMTc5YTcyLTMzODMtNDliYi1iOGIzLWM1ZjFkZTQ5M2ZlMyI=",
+      "node": {
+        "__typename": "CustomerOrder",
+        "orderId": "bc179a72-3383-49bb-b8b3-c5f1de493fe3",
+        "orderNumber": "543423219",
+        "orderTime": "2026-03-13T04:33:05.368Z",
+        "orderType": "ECOMMERCE",
+        "status": "CLOSED",
+        "authorizedLoyaltyMetrics": {
+          "points": {
+            "burned": 0,
+            "earned": 110,
+            "earnedSources": [
+              { "title": "Base", "value": "99", "rawValue": 99.9 },
+              { "title": "Bonus", "value": "9", "rawValue": 9.99 },
+              { "title": "Bonus", "value": "0", "rawValue": 0 }
+            ]
+          }
+        },
+        "total": { "amount": 1093, "currencyCode": "USD" },
+        "lineItems": [
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 6,
+            "name": "Fire Sauce Packet",
+            "lineItemId": "e9bf09a6-fde5-4eaf-843b-00a8a63c211d",
+            "orderConfiguredProduct": {
+              "name": "Fire Sauce Packet",
+              "orderProduct": {
+                "productCode": "22759",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "22759",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderBundleLineItem",
+            "quantity": 1,
+            "name": "Discovery Luxe Box",
+            "lineItemId": "f2e01bbb-8f84-479f-9abb-3226918daf3d",
+            "orderConfiguredBundle": {
+              "orderBundle": {
+                "bundleCode": "27058",
+                "name": "Discovery Luxe Box",
+                "primaryImage": {
+                  "alt": "Discovery Luxe Box",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/27058_discovery_box_640x650.jpg"
+                }
+              },
+              "orderConfiguredChoices": [
+                {
+                  "orderConfiguredProduct": {
+                    "name": "MTN DEW® Baja Blast™ Zero Sugar",
+                    "orderProduct": {
+                      "productCode": "1110Main",
+                      "primaryImage": {
+                        "alt": "MTN DEW® Baja Blast™ Zero Sugar",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "1109",
+                      "name": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+                      "primaryImage": {
+                        "url": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_640x650.jpg",
+                        "alt": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Chicken Bacon Ranch Street Chalupas",
+                    "orderProduct": {
+                      "productCode": "27057",
+                      "primaryImage": {
+                        "alt": "Chicken Bacon Ranch Street Chalupas",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/27057_chicken_bacon_ranch_street_chalupas_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "27057",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Chicken Bacon Ranch Street Chalupas",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/27057_chicken_bacon_ranch_street_chalupas_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Cheesy Bean and Rice Burrito",
+                    "orderProduct": {
+                      "productCode": "22283",
+                      "primaryImage": {
+                        "alt": "Cheesy Bean and Rice Burrito",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22283_cheesy_bean_and_rice_burrito_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22283",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Cheesy Bean and Rice Burrito",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22283_cheesy_bean_and_rice_burrito_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Chips and Nacho Cheese Sauce",
+                    "orderProduct": {
+                      "productCode": "22500",
+                      "primaryImage": {
+                        "alt": "Chips and Nacho Cheese Sauce",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22500",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Chips and Nacho Cheese Sauce",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "inStoreOrderId": "986735",
+        "orderStore": {
+          "storeNumber": "004445",
+          "timezone": "America/Los_Angeles",
+          "autoCheckIn": false,
+          "address": {
+            "address1": "774 S Main St",
+            "address2": null,
+            "city": "Milpitas",
+            "countryCode": "US",
+            "phone": "+14082633274",
+            "postalCode": "95035",
+            "state": "CA"
+          }
+        },
+        "occasion": "DRIVE_THRU",
+        "refunds": []
+      }
+    },
+    {
+      "cursor": "IjdkZDdmNzIwLWZkN2MtNDJjNi1iMmM3LTk0NGU2ODllM2YyMiI=",
+      "node": {
+        "__typename": "CustomerOrder",
+        "orderId": "7dd7f720-fd7c-42c6-b2c7-944e689e3f22",
+        "orderNumber": "539294200",
+        "orderTime": "2026-03-08T17:24:25.870Z",
+        "orderType": "ECOMMERCE",
+        "status": "CLOSED",
+        "authorizedLoyaltyMetrics": {
+          "points": {
+            "burned": 0,
+            "earned": 0,
+            "earnedSources": [
+              { "title": "Base", "value": "0", "rawValue": 0 },
+              { "title": "Bonus", "value": "0", "rawValue": 0 },
+              { "title": "Bonus", "value": "0", "rawValue": 0 }
+            ]
+          }
+        },
+        "total": { "amount": 0, "currencyCode": "USD" },
+        "lineItems": [
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 1,
+            "name": "Cheesy Toasted Breakfast Burrito Sausage",
+            "lineItemId": "0dfe3875-9925-4284-8a25-93465070fbb6",
+            "orderConfiguredProduct": {
+              "name": "Cheesy Toasted Breakfast Burrito Sausage",
+              "orderProduct": {
+                "productCode": "30180",
+                "primaryImage": {
+                  "alt": "Cheesy Toasted Breakfast Burrito Sausage",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/30180_cheesy_toasted_breakfast_burrito_sausage_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "30180",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Cheesy Toasted Breakfast Burrito Sausage",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/30180_cheesy_toasted_breakfast_burrito_sausage_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 2,
+            "name": "Fire Sauce Packet",
+            "lineItemId": "61a02a19-4518-476f-afa1-d1269a6e7ef3",
+            "orderConfiguredProduct": {
+              "name": "Fire Sauce Packet",
+              "orderProduct": {
+                "productCode": "22759",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "22759",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              }
+            }
+          }
+        ],
+        "inStoreOrderId": "986238",
+        "orderStore": {
+          "storeNumber": "004445",
+          "timezone": "America/Los_Angeles",
+          "autoCheckIn": false,
+          "address": {
+            "address1": "774 S Main St",
+            "address2": null,
+            "city": "Milpitas",
+            "countryCode": "US",
+            "phone": "+14082633274",
+            "postalCode": "95035",
+            "state": "CA"
+          }
+        },
+        "occasion": "DRIVE_THRU",
+        "refunds": []
+      }
+    },
+    {
+      "cursor": "IjI0M2IyNjdhLWIxOTgtNDBkYS04NTQzLWEzYzdkZjdjNmZmMCI=",
+      "node": {
+        "__typename": "CustomerOrder",
+        "orderId": "243b267a-b198-40da-8543-a3c7df7c6ff0",
+        "orderNumber": "538104627",
+        "orderTime": "2026-03-07T02:57:21.742Z",
+        "orderType": "ECOMMERCE",
+        "status": "CLOSED",
+        "authorizedLoyaltyMetrics": {
+          "points": {
+            "burned": 0,
+            "earned": 102,
+            "earnedSources": [
+              { "title": "Base", "value": "92", "rawValue": 92.9 },
+              { "title": "Bonus", "value": "9", "rawValue": 9.29 },
+              { "title": "Bonus", "value": "0", "rawValue": 0 }
+            ]
+          }
+        },
+        "total": { "amount": 1016, "currencyCode": "USD" },
+        "lineItems": [
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 1,
+            "name": "Soft Taco",
+            "lineItemId": "8463e57d-15ee-41c3-b0b7-686448dd9fd8",
+            "orderConfiguredProduct": {
+              "name": "Soft Taco",
+              "orderProduct": {
+                "productCode": "22110",
+                "primaryImage": {
+                  "alt": "Soft Taco",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "22110",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Soft Taco",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderBundleLineItem",
+            "quantity": 1,
+            "name": "Build Your Own Luxe Cravings Box",
+            "lineItemId": "9cf69325-7d6f-451e-9947-e290d0b7bdfd",
+            "orderConfiguredBundle": {
+              "orderBundle": {
+                "bundleCode": "23551",
+                "name": "Build Your Own Luxe Cravings Box",
+                "primaryImage": {
+                  "alt": "Build Your Own Luxe Cravings Box",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/23550_build_your_own_luxe_cravings_box_640x650.jpg"
+                }
+              },
+              "orderConfiguredChoices": [
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Cheese Quesadilla",
+                    "orderProduct": {
+                      "productCode": "22320",
+                      "primaryImage": {
+                        "alt": "Cheese Quesadilla",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22320",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Cheese Quesadilla",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Soft Taco",
+                    "orderProduct": {
+                      "productCode": "22110",
+                      "primaryImage": {
+                        "alt": "Soft Taco",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22110",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Soft Taco",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Chips and Nacho Cheese Sauce",
+                    "orderProduct": {
+                      "productCode": "22500",
+                      "primaryImage": {
+                        "alt": "Chips and Nacho Cheese Sauce",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22500",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Chips and Nacho Cheese Sauce",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "MTN DEW® Baja Blast™ Zero Sugar",
+                    "orderProduct": {
+                      "productCode": "1110Main",
+                      "primaryImage": {
+                        "alt": "MTN DEW® Baja Blast™ Zero Sugar",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "1109",
+                      "name": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+                      "primaryImage": {
+                        "url": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_640x650.jpg",
+                        "alt": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+                        "primary": true
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "inStoreOrderId": "986066",
+        "orderStore": {
+          "storeNumber": "004445",
+          "timezone": "America/Los_Angeles",
+          "autoCheckIn": false,
+          "address": {
+            "address1": "774 S Main St",
+            "address2": null,
+            "city": "Milpitas",
+            "countryCode": "US",
+            "phone": "+14082633274",
+            "postalCode": "95035",
+            "state": "CA"
+          }
+        },
+        "occasion": "DRIVE_THRU",
+        "refunds": []
+      }
+    },
+    {
+      "cursor": "IjViYTFjZmUzLWViNzgtNGYzNi1iNGZlLWFjODRlMTk2Y2UyMiI=",
+      "node": {
+        "__typename": "CustomerOrder",
+        "orderId": "5ba1cfe3-eb78-4f36-b4fe-ac84e196ce22",
+        "orderNumber": "533339682",
+        "orderTime": "2026-03-01T23:06:34.469Z",
+        "orderType": "ECOMMERCE",
+        "status": "CLOSED",
+        "authorizedLoyaltyMetrics": {
+          "points": {
+            "burned": 0,
+            "earned": 177,
+            "earnedSources": [
+              { "title": "Base", "value": "160", "rawValue": 160.7 },
+              { "title": "Bonus", "value": "16", "rawValue": 16.07 },
+              { "title": "Bonus", "value": "0", "rawValue": 0 }
+            ]
+          }
+        },
+        "total": { "amount": 1758, "currencyCode": "USD" },
+        "lineItems": [
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 1,
+            "name": "Chicken Bacon Ranch Nacho Fries",
+            "lineItemId": "e58eb39a-60a9-4bb3-8df1-3fc7f534b654",
+            "orderConfiguredProduct": {
+              "name": "Chicken Bacon Ranch Nacho Fries",
+              "orderProduct": {
+                "productCode": "23895",
+                "primaryImage": {
+                  "alt": "Chicken Bacon Ranch Nacho Fries",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/23895_chicken_bacon_ranch_nacho_fries_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "23895",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Chicken Bacon Ranch Nacho Fries",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/23895_chicken_bacon_ranch_nacho_fries_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 1,
+            "name": "Chicken Quesadilla",
+            "lineItemId": "5a353e97-34cc-4871-b980-c648365eec8f",
+            "orderConfiguredProduct": {
+              "name": "Chicken Quesadilla",
+              "orderProduct": {
+                "productCode": "22321",
+                "primaryImage": {
+                  "alt": "Chicken Quesadilla",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22321_quesadilla_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "22321",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Chicken Quesadilla",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22321_quesadilla_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 1,
+            "name": "Soft Taco Supreme®",
+            "lineItemId": "3f11a2a5-8de6-48da-9db0-886dc237b5ca",
+            "orderConfiguredProduct": {
+              "name": "Soft Taco Supreme®",
+              "orderProduct": {
+                "productCode": "22111",
+                "primaryImage": {
+                  "alt": "Soft Taco Supreme®",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22111_soft_taco_supreme_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "22111",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Soft Taco Supreme®",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22111_soft_taco_supreme_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderBundleLineItem",
+            "quantity": 1,
+            "name": "Happier Hour® Freeze",
+            "lineItemId": "98160ad2-eb43-4c83-8f65-970781c2bdae",
+            "orderConfiguredBundle": {
+              "orderBundle": {
+                "bundleCode": "23543",
+                "name": "Happier Hour® Freeze",
+                "primaryImage": {
+                  "alt": "Happier Hour® Freeze",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/23543_happier_hour_freeze_640x650.jpg"
+                }
+              },
+              "orderConfiguredChoices": [
+                {
+                  "orderConfiguredProduct": {
+                    "name": "MTN DEW® Baja Blast® Freeze",
+                    "orderProduct": {
+                      "productCode": "1491Main",
+                      "primaryImage": {
+                        "alt": "MTN DEW® Baja Blast® Freeze",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/1491_mtn_dew_baja_blast_freeze_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "1491",
+                      "name": "MTN DEW® Baja Blast® Freeze - Regular",
+                      "primaryImage": {
+                        "url": "https://www.tacobell.com/images/1491_mtn_dew_baja_blast_freeze_640x650.jpg",
+                        "alt": "MTN DEW® Baja Blast® Freeze - Regular",
+                        "primary": true
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "inStoreOrderId": "985429",
+        "orderStore": {
+          "storeNumber": "004445",
+          "timezone": "America/Los_Angeles",
+          "autoCheckIn": false,
+          "address": {
+            "address1": "774 S Main St",
+            "address2": null,
+            "city": "Milpitas",
+            "countryCode": "US",
+            "phone": "+14082633274",
+            "postalCode": "95035",
+            "state": "CA"
+          }
+        },
+        "occasion": "DRIVE_THRU",
+        "refunds": []
+      }
+    },
+    {
+      "cursor": "Ijg5YTQzOWFkLWY4NWMtNGQ4My1hNWE0LWYzZDk2NmI3YTAzMSI=",
+      "node": {
+        "__typename": "CustomerOrder",
+        "orderId": "89a439ad-f85c-4d83-a5a4-f3d966b7a031",
+        "orderNumber": "526554739",
+        "orderTime": "2026-02-22T04:34:26.467Z",
+        "orderType": "ECOMMERCE",
+        "status": "CLOSED",
+        "authorizedLoyaltyMetrics": {
+          "points": {
+            "burned": 0,
+            "earned": 139,
+            "earnedSources": [
+              { "title": "Base", "value": "126", "rawValue": 126.2 },
+              { "title": "Bonus", "value": "12", "rawValue": 12.62 },
+              { "title": "Bonus", "value": "0", "rawValue": 0 }
+            ]
+          }
+        },
+        "total": { "amount": 1380, "currencyCode": "USD" },
+        "lineItems": [
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 1,
+            "name": "Mexican Pizza",
+            "lineItemId": "e0057e5e-0f70-405c-ace5-4c25a7e58521",
+            "orderConfiguredProduct": {
+              "name": "Mexican Pizza",
+              "orderProduct": {
+                "productCode": "22303",
+                "primaryImage": {
+                  "alt": "Mexican Pizza",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22303_mexican_pizza_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "22303",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Mexican Pizza",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22303_mexican_pizza_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 10,
+            "name": "Fire Sauce Packet",
+            "lineItemId": "04c60c49-f359-469e-a141-188b59bac416",
+            "orderConfiguredProduct": {
+              "name": "Fire Sauce Packet",
+              "orderProduct": {
+                "productCode": "22759",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "22759",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 3,
+            "name": "Diablo Sauce Packet",
+            "lineItemId": "97c53d8f-468d-4f8a-a73e-d8e77485caf3",
+            "orderConfiguredProduct": {
+              "name": "Diablo Sauce Packet",
+              "orderProduct": {
+                "productCode": "22765",
+                "primaryImage": {
+                  "alt": "Diablo Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22765_diablo_sauce_packet_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "22765",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Diablo Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22765_diablo_sauce_packet_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderBundleLineItem",
+            "quantity": 1,
+            "name": "Build Your Own Luxe Cravings Box",
+            "lineItemId": "0406e675-057d-483e-85f7-a0df52fd5028",
+            "orderConfiguredBundle": {
+              "orderBundle": {
+                "bundleCode": "23551",
+                "name": "Build Your Own Luxe Cravings Box",
+                "primaryImage": {
+                  "alt": "Build Your Own Luxe Cravings Box",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/23550_build_your_own_luxe_cravings_box_640x650.jpg"
+                }
+              },
+              "orderConfiguredChoices": [
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Cheese Quesadilla",
+                    "orderProduct": {
+                      "productCode": "22320",
+                      "primaryImage": {
+                        "alt": "Cheese Quesadilla",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22320",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Cheese Quesadilla",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Bean Burrito",
+                    "orderProduct": {
+                      "productCode": "22200",
+                      "primaryImage": {
+                        "alt": "Bean Burrito",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22200_bean_burrito_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22200",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Bean Burrito",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22200_bean_burrito_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Chips and Nacho Cheese Sauce",
+                    "orderProduct": {
+                      "productCode": "22500",
+                      "primaryImage": {
+                        "alt": "Chips and Nacho Cheese Sauce",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22500",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Chips and Nacho Cheese Sauce",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "MTN DEW® Baja Blast®",
+                    "orderProduct": {
+                      "productCode": "1027Main",
+                      "primaryImage": {
+                        "alt": "MTN DEW® Baja Blast®",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/1027_mountain_dew_baja_blast_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "1026",
+                      "name": "Medium MTN DEW® Baja Blast®",
+                      "primaryImage": {
+                        "url": "https://www.tacobell.com/images/1027_mountain_dew_baja_blast_640x650.jpg",
+                        "alt": "Medium MTN DEW® Baja Blast®",
+                        "primary": true
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "inStoreOrderId": "984498",
+        "orderStore": {
+          "storeNumber": "004445",
+          "timezone": "America/Los_Angeles",
+          "autoCheckIn": false,
+          "address": {
+            "address1": "774 S Main St",
+            "address2": null,
+            "city": "Milpitas",
+            "countryCode": "US",
+            "phone": "+14082633274",
+            "postalCode": "95035",
+            "state": "CA"
+          }
+        },
+        "occasion": "DRIVE_THRU",
+        "refunds": []
+      }
+    },
+    {
+      "cursor": "ImIzNTE0ODAwLWJiMWYtNDE2Ni1hYjI1LTRkYzQwN2JiNjc2OSI=",
+      "node": {
+        "__typename": "CustomerOrder",
+        "orderId": "b3514800-bb1f-4166-ab25-4dc407bb6769",
+        "orderNumber": "521357326",
+        "orderTime": "2026-02-16T06:05:50.301Z",
+        "orderType": "ECOMMERCE",
+        "status": "CLOSED",
+        "authorizedLoyaltyMetrics": {
+          "points": {
+            "burned": 0,
+            "earned": 110,
+            "earnedSources": [
+              { "title": "Base", "value": "99", "rawValue": 99.7 },
+              { "title": "Bonus", "value": "9", "rawValue": 9.97 },
+              { "title": "Bonus", "value": "0", "rawValue": 0 }
+            ]
+          }
+        },
+        "total": { "amount": 1090, "currencyCode": "USD" },
+        "lineItems": [
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 1,
+            "name": "Avocado Ranch Chicken Stacker",
+            "lineItemId": "a1fd9ce5-958e-4138-b714-8055ed302501",
+            "orderConfiguredProduct": {
+              "name": "Avocado Ranch Chicken Stacker",
+              "orderProduct": {
+                "productCode": "25500",
+                "primaryImage": {
+                  "alt": "Avocado Ranch Chicken Stacker",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/25500_chipotle_ranch_chicken_stacker_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "25500",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Avocado Ranch Chicken Stacker",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/25500_chipotle_ranch_chicken_stacker_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 6,
+            "name": "Fire Sauce Packet",
+            "lineItemId": "aeeac828-2049-4568-abcc-2341c064c1d7",
+            "orderConfiguredProduct": {
+              "name": "Fire Sauce Packet",
+              "orderProduct": {
+                "productCode": "22759",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "22759",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 1,
+            "name": "Cinnabon Delights® 2 Pack",
+            "lineItemId": "32f82842-f1ca-4805-b582-7e6a484a1099",
+            "orderConfiguredProduct": {
+              "name": "Cinnabon Delights® 2 Pack",
+              "orderProduct": {
+                "productCode": "30046",
+                "primaryImage": {
+                  "alt": "Cinnabon Delights® 2 Pack",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/30046_cinnabon_delights_2_pack_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "30046",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Cinnabon Delights® 2 Pack",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/30046_cinnabon_delights_2_pack_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderBundleLineItem",
+            "quantity": 1,
+            "name": "Chips and Nacho Supreme Dip",
+            "lineItemId": "befa8e91-f35d-4b2a-a9aa-f5c7ae94482a",
+            "orderConfiguredBundle": {
+              "orderBundle": {
+                "bundleCode": "25509",
+                "name": "Chips and Nacho Supreme Dip",
+                "primaryImage": {
+                  "alt": "Chips and Nacho Supreme Dip",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/25509_chips_and_nacho_supreme_dip_new_640x650.jpg"
+                }
+              },
+              "orderConfiguredChoices": [
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Chips",
+                    "orderProduct": {
+                      "productCode": "25507",
+                      "primaryImage": {
+                        "alt": "Chips",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/25507_chips_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "25507",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Chips",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/25507_chips_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Supreme Dip",
+                    "orderProduct": {
+                      "productCode": "25508",
+                      "primaryImage": {
+                        "alt": "Supreme Dip",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/25508_supreme_dip_new_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "25508",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Supreme Dip",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/25508_supreme_dip_new_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "inStoreOrderId": "983788",
+        "orderStore": {
+          "storeNumber": "004445",
+          "timezone": "America/Los_Angeles",
+          "autoCheckIn": false,
+          "address": {
+            "address1": "774 S Main St",
+            "address2": null,
+            "city": "Milpitas",
+            "countryCode": "US",
+            "phone": "+14082633274",
+            "postalCode": "95035",
+            "state": "CA"
+          }
+        },
+        "occasion": "DRIVE_THRU",
+        "refunds": []
+      }
+    },
+    {
+      "cursor": "ImMxZGMyMmU0LWVjYjEtNDRjNS1hMTkxLTkyODYzZjg1NDgwZCI=",
+      "node": {
+        "__typename": "CustomerOrder",
+        "orderId": "c1dc22e4-ecb1-44c5-a191-92863f85480d",
+        "orderNumber": "518753281",
+        "orderTime": "2026-02-13T03:31:01.967Z",
+        "orderType": "ECOMMERCE",
+        "status": "CLOSED",
+        "authorizedLoyaltyMetrics": {
+          "points": {
+            "burned": 0,
+            "earned": 91,
+            "earnedSources": [
+              { "title": "Base", "value": "82", "rawValue": 82.9 },
+              { "title": "Bonus", "value": "8", "rawValue": 8.29 },
+              { "title": "Bonus", "value": "0", "rawValue": 0 }
+            ]
+          }
+        },
+        "total": { "amount": 907, "currencyCode": "USD" },
+        "lineItems": [
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 11,
+            "name": "Fire Sauce Packet",
+            "lineItemId": "4f67e737-fdd7-4a95-becd-3dc63ff01315",
+            "orderConfiguredProduct": {
+              "name": "Fire Sauce Packet",
+              "orderProduct": {
+                "productCode": "22759",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "22759",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderBundleLineItem",
+            "quantity": 1,
+            "name": "Build Your Own Luxe Cravings Box",
+            "lineItemId": "f53e29f7-e48e-4de5-8952-68e2cbd9706a",
+            "orderConfiguredBundle": {
+              "orderBundle": {
+                "bundleCode": "23551",
+                "name": "Build Your Own Luxe Cravings Box",
+                "primaryImage": {
+                  "alt": "Build Your Own Luxe Cravings Box",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/23550_build_your_own_luxe_cravings_box_640x650.jpg"
+                }
+              },
+              "orderConfiguredChoices": [
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Cheese Quesadilla",
+                    "orderProduct": {
+                      "productCode": "22320",
+                      "primaryImage": {
+                        "alt": "Cheese Quesadilla",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22320",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Cheese Quesadilla",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Soft Taco",
+                    "orderProduct": {
+                      "productCode": "22110",
+                      "primaryImage": {
+                        "alt": "Soft Taco",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22110",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Soft Taco",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Chips and Nacho Cheese Sauce",
+                    "orderProduct": {
+                      "productCode": "22500",
+                      "primaryImage": {
+                        "alt": "Chips and Nacho Cheese Sauce",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22500",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Chips and Nacho Cheese Sauce",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "MTN DEW® Baja Blast™ Zero Sugar",
+                    "orderProduct": {
+                      "productCode": "1110Main",
+                      "primaryImage": {
+                        "alt": "MTN DEW® Baja Blast™ Zero Sugar",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "1109",
+                      "name": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+                      "primaryImage": {
+                        "url": "https://www.tacobell.com/images/1110_mountain_dew_baja_blast_zero_640x650.jpg",
+                        "alt": "Medium MTN DEW® Baja Blast™ Zero Sugar",
+                        "primary": true
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "inStoreOrderId": "983419",
+        "orderStore": {
+          "storeNumber": "004445",
+          "timezone": "America/Los_Angeles",
+          "autoCheckIn": false,
+          "address": {
+            "address1": "774 S Main St",
+            "address2": null,
+            "city": "Milpitas",
+            "countryCode": "US",
+            "phone": "+14082633274",
+            "postalCode": "95035",
+            "state": "CA"
+          }
+        },
+        "occasion": "DRIVE_THRU",
+        "refunds": []
+      }
+    },
+    {
+      "cursor": "ImRjMjZkYzI3LWE1NmEtNGRiZi1hMjNmLWFlODY4YmU2ODlhYSI=",
+      "node": {
+        "__typename": "CustomerOrder",
+        "orderId": "dc26dc27-a56a-4dbf-a23f-ae868be689aa",
+        "orderNumber": "509478041",
+        "orderTime": "2026-02-02T04:19:42.746Z",
+        "orderType": "ECOMMERCE",
+        "status": "CLOSED",
+        "authorizedLoyaltyMetrics": {
+          "points": {
+            "burned": 0,
+            "earned": 125,
+            "earnedSources": [
+              { "title": "Base", "value": "113", "rawValue": 113.7 },
+              { "title": "Bonus", "value": "11", "rawValue": 11.37 },
+              { "title": "Bonus", "value": "0", "rawValue": 0 }
+            ]
+          }
+        },
+        "total": { "amount": 1244, "currencyCode": "USD" },
+        "lineItems": [
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 1,
+            "name": "Avocado Ranch Chicken Stacker",
+            "lineItemId": "7cee8aa2-4581-4083-ac6c-6db18b88460a",
+            "orderConfiguredProduct": {
+              "name": "Avocado Ranch Chicken Stacker",
+              "orderProduct": {
+                "productCode": "25500",
+                "primaryImage": {
+                  "alt": "Avocado Ranch Chicken Stacker",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/25500_chipotle_ranch_chicken_stacker_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "25500",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Avocado Ranch Chicken Stacker",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/25500_chipotle_ranch_chicken_stacker_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 1,
+            "name": "Steak Garlic Nacho Fries",
+            "lineItemId": "65bb95c5-77d6-4cf2-9c6b-5da10fd6d96a",
+            "orderConfiguredProduct": {
+              "name": "Steak Garlic Nacho Fries",
+              "orderProduct": {
+                "productCode": "23891",
+                "primaryImage": {
+                  "alt": "Steak Garlic Nacho Fries",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/23891_steak_garlic_nacho_fries_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "23891",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Steak Garlic Nacho Fries",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/23891_steak_garlic_nacho_fries_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 10,
+            "name": "Fire Sauce Packet",
+            "lineItemId": "d0c0a3b5-6f2a-4fed-a4e5-9f3ea56decae",
+            "orderConfiguredProduct": {
+              "name": "Fire Sauce Packet",
+              "orderProduct": {
+                "productCode": "22759",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "22759",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderBundleLineItem",
+            "quantity": 1,
+            "name": "Chips and Nacho Supreme Dip",
+            "lineItemId": "525d825b-3f76-400e-aaed-26f9194d6fc4",
+            "orderConfiguredBundle": {
+              "orderBundle": {
+                "bundleCode": "25509",
+                "name": "Chips and Nacho Supreme Dip",
+                "primaryImage": {
+                  "alt": "Chips and Nacho Supreme Dip",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/25509_chips_and_nacho_supreme_dip_new_640x650.jpg"
+                }
+              },
+              "orderConfiguredChoices": [
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Chips",
+                    "orderProduct": {
+                      "productCode": "25507",
+                      "primaryImage": {
+                        "alt": "Chips",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/25507_chips_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "25507",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Chips",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/25507_chips_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Supreme Dip",
+                    "orderProduct": {
+                      "productCode": "25508",
+                      "primaryImage": {
+                        "alt": "Supreme Dip",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/25508_supreme_dip_new_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "25508",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Supreme Dip",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/25508_supreme_dip_new_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "inStoreOrderId": "982129",
+        "orderStore": {
+          "storeNumber": "004445",
+          "timezone": "America/Los_Angeles",
+          "autoCheckIn": false,
+          "address": {
+            "address1": "774 S Main St",
+            "address2": null,
+            "city": "Milpitas",
+            "countryCode": "US",
+            "phone": "+14082633274",
+            "postalCode": "95035",
+            "state": "CA"
+          }
+        },
+        "occasion": "DRIVE_THRU",
+        "refunds": []
+      }
+    },
+    {
+      "cursor": "IjVlMzA4NzVkLTZmYzMtNDE3My04NmNjLWI5MmRjZjFiNjEzNiI=",
+      "node": {
+        "__typename": "CustomerOrder",
+        "orderId": "5e30875d-6fc3-4173-86cc-b92dcf1b6136",
+        "orderNumber": "508693621",
+        "orderTime": "2026-02-01T04:29:13.382Z",
+        "orderType": "ECOMMERCE",
+        "status": "CLOSED",
+        "authorizedLoyaltyMetrics": {
+          "points": {
+            "burned": 0,
+            "earned": 102,
+            "earnedSources": [
+              { "title": "Base", "value": "92", "rawValue": 92.9 },
+              { "title": "Bonus", "value": "9", "rawValue": 9.29 },
+              { "title": "Bonus", "value": "0", "rawValue": 0 }
+            ]
+          }
+        },
+        "total": { "amount": 1016, "currencyCode": "USD" },
+        "lineItems": [
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 10,
+            "name": "Fire Sauce Packet",
+            "lineItemId": "c13d17ed-752d-4f88-b999-c1e995bc71b6",
+            "orderConfiguredProduct": {
+              "name": "Fire Sauce Packet",
+              "orderProduct": {
+                "productCode": "22759",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "22759",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderBundleLineItem",
+            "quantity": 1,
+            "name": "Build Your Own Luxe Cravings Box",
+            "lineItemId": "51d00929-6e50-474f-84a8-25754f64809f",
+            "orderConfiguredBundle": {
+              "orderBundle": {
+                "bundleCode": "23551",
+                "name": "Build Your Own Luxe Cravings Box",
+                "primaryImage": {
+                  "alt": "Build Your Own Luxe Cravings Box",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/23550_build_your_own_luxe_cravings_box_640x650.jpg"
+                }
+              },
+              "orderConfiguredChoices": [
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Cheese Quesadilla",
+                    "orderProduct": {
+                      "productCode": "22320",
+                      "primaryImage": {
+                        "alt": "Cheese Quesadilla",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22320",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Cheese Quesadilla",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Soft Taco",
+                    "orderProduct": {
+                      "productCode": "22110",
+                      "primaryImage": {
+                        "alt": "Soft Taco",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22110",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Soft Taco",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Chips and Nacho Cheese Sauce",
+                    "orderProduct": {
+                      "productCode": "22500",
+                      "primaryImage": {
+                        "alt": "Chips and Nacho Cheese Sauce",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22500",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Chips and Nacho Cheese Sauce",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "MTN DEW® Baja Blast®",
+                    "orderProduct": {
+                      "productCode": "1027Main",
+                      "primaryImage": {
+                        "alt": "MTN DEW® Baja Blast®",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/1027_mountain_dew_baja_blast_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "1026",
+                      "name": "Medium MTN DEW® Baja Blast®",
+                      "primaryImage": {
+                        "url": "https://www.tacobell.com/images/1027_mountain_dew_baja_blast_640x650.jpg",
+                        "alt": "Medium MTN DEW® Baja Blast®",
+                        "primary": true
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "inStoreOrderId": "981983",
+        "orderStore": {
+          "storeNumber": "004445",
+          "timezone": "America/Los_Angeles",
+          "autoCheckIn": false,
+          "address": {
+            "address1": "774 S Main St",
+            "address2": null,
+            "city": "Milpitas",
+            "countryCode": "US",
+            "phone": "+14082633274",
+            "postalCode": "95035",
+            "state": "CA"
+          }
+        },
+        "occasion": "DRIVE_THRU",
+        "refunds": []
+      }
+    },
+    {
+      "cursor": "IjhhYjc2YzM5LTA3YzQtNDU4Yy04YTU0LWY2YmRiYjgwMGZiMiI=",
+      "node": {
+        "__typename": "CustomerOrder",
+        "orderId": "8ab76c39-07c4-458c-8a54-f6bdbb800fb2",
+        "orderNumber": "498938849",
+        "orderTime": "2026-01-20T18:17:04.636Z",
+        "orderType": "ECOMMERCE",
+        "status": "CLOSED",
+        "total": { "amount": 0, "currencyCode": "USD" },
+        "lineItems": [
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 1,
+            "name": "Breakfast Quesadilla Sausage",
+            "lineItemId": "0b532140-2e1e-4444-a0ce-3c5a87b56e9b",
+            "orderConfiguredProduct": {
+              "name": "Breakfast Quesadilla Sausage",
+              "orderProduct": {
+                "productCode": "30152",
+                "primaryImage": {
+                  "alt": "Breakfast Quesadilla Sausage",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/30152_breakfast_quesadilla_sausage_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "30152",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Breakfast Quesadilla Sausage",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/30152_breakfast_quesadilla_sausage_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 6,
+            "name": "Fire Sauce Packet",
+            "lineItemId": "eb6e3bea-9f5b-466f-85c4-20bd7f616bfa",
+            "orderConfiguredProduct": {
+              "name": "Fire Sauce Packet",
+              "orderProduct": {
+                "productCode": "22759",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "22759",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              }
+            }
+          }
+        ],
+        "inStoreOrderId": "988375",
+        "orderStore": {
+          "storeNumber": "000992",
+          "timezone": "America/Los_Angeles",
+          "autoCheckIn": false,
+          "address": {
+            "address1": "1365 S Park Victoria",
+            "address2": null,
+            "city": "Milpitas",
+            "countryCode": "US",
+            "phone": "+14082637833",
+            "postalCode": "95035",
+            "state": "CA"
+          }
+        },
+        "occasion": "CARRYOUT",
+        "refunds": []
+      }
+    },
+    {
+      "cursor": "ImE2ODAxZDQwLTM3OWUtNDMxOC1iOWIxLWIwODllMjY0MTY4NCI=",
+      "node": {
+        "__typename": "CustomerOrder",
+        "orderId": "a6801d40-379e-4318-b9b1-b089e2641684",
+        "orderNumber": "496168552",
+        "orderTime": "2026-01-17T06:06:44.795Z",
+        "orderType": "ECOMMERCE",
+        "status": "CLOSED",
+        "total": { "amount": 2437, "currencyCode": "USD" },
+        "lineItems": [
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 1,
+            "name": "Double Stacked Taco",
+            "lineItemId": "278d0f55-ad54-491f-9e63-444192e3ed38",
+            "orderConfiguredProduct": {
+              "name": "Double Stacked Taco",
+              "orderProduct": {
+                "productCode": "26018",
+                "primaryImage": {
+                  "alt": "Double Stacked Taco",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/26018_new_double_stacked_taco_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "26018",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Double Stacked Taco",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/26018_new_double_stacked_taco_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 5,
+            "name": "Diablo Sauce Packet",
+            "lineItemId": "de9f6401-fd50-4fcb-81c3-57bb85aeefb2",
+            "orderConfiguredProduct": {
+              "name": "Diablo Sauce Packet",
+              "orderProduct": {
+                "productCode": "22765",
+                "primaryImage": {
+                  "alt": "Diablo Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22765_diablo_sauce_packet_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "22765",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Diablo Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22765_diablo_sauce_packet_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 15,
+            "name": "Fire Sauce Packet",
+            "lineItemId": "7f6c460b-52ba-4e71-be70-0a27f4d06c47",
+            "orderConfiguredProduct": {
+              "name": "Fire Sauce Packet",
+              "orderProduct": {
+                "productCode": "22759",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "22759",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderBundleLineItem",
+            "quantity": 1,
+            "name": "Chips and Nacho Supreme Dip",
+            "lineItemId": "19f73ce8-f098-4ac9-a22e-19caa49b0751",
+            "orderConfiguredBundle": {
+              "orderBundle": {
+                "bundleCode": "25509",
+                "name": "Chips and Nacho Supreme Dip",
+                "primaryImage": {
+                  "alt": "Chips and Nacho Supreme Dip",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/25509_chips_and_nacho_supreme_dip_new_640x650.jpg"
+                }
+              },
+              "orderConfiguredChoices": [
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Chips",
+                    "orderProduct": {
+                      "productCode": "25507",
+                      "primaryImage": {
+                        "alt": "Chips",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/25507_chips_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "25507",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Chips",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/25507_chips_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Supreme Dip",
+                    "orderProduct": {
+                      "productCode": "25508",
+                      "primaryImage": {
+                        "alt": "Supreme Dip",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/25508_supreme_dip_new_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "25508",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Supreme Dip",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/25508_supreme_dip_new_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "__typename": "OrderBundleLineItem",
+            "quantity": 1,
+            "name": "Build Your Own Luxe Cravings Box",
+            "lineItemId": "abab4e5e-0042-4c43-bc2a-dc13d6016661",
+            "orderConfiguredBundle": {
+              "orderBundle": {
+                "bundleCode": "23551",
+                "name": "Build Your Own Luxe Cravings Box",
+                "primaryImage": {
+                  "alt": "Build Your Own Luxe Cravings Box",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/23550_build_your_own_luxe_cravings_box_640x650.jpg"
+                }
+              },
+              "orderConfiguredChoices": [
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Cheese Quesadilla",
+                    "orderProduct": {
+                      "productCode": "22320",
+                      "primaryImage": {
+                        "alt": "Cheese Quesadilla",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22320",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Cheese Quesadilla",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Bean Burrito",
+                    "orderProduct": {
+                      "productCode": "22200",
+                      "primaryImage": {
+                        "alt": "Bean Burrito",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22200_bean_burrito_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22200",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Bean Burrito",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22200_bean_burrito_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Chips and Nacho Cheese Sauce",
+                    "orderProduct": {
+                      "productCode": "22500",
+                      "primaryImage": {
+                        "alt": "Chips and Nacho Cheese Sauce",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22500",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Chips and Nacho Cheese Sauce",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "MTN DEW® Baja Blast®",
+                    "orderProduct": {
+                      "productCode": "1027Main",
+                      "primaryImage": {
+                        "alt": "MTN DEW® Baja Blast®",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/1027_mountain_dew_baja_blast_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "1026",
+                      "name": "Medium MTN DEW® Baja Blast®",
+                      "primaryImage": {
+                        "url": "https://www.tacobell.com/images/1027_mountain_dew_baja_blast_640x650.jpg",
+                        "alt": "Medium MTN DEW® Baja Blast®",
+                        "primary": true
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "inStoreOrderId": "987833",
+        "orderStore": {
+          "storeNumber": "000992",
+          "timezone": "America/Los_Angeles",
+          "autoCheckIn": false,
+          "address": {
+            "address1": "1365 S Park Victoria",
+            "address2": null,
+            "city": "Milpitas",
+            "countryCode": "US",
+            "phone": "+14082637833",
+            "postalCode": "95035",
+            "state": "CA"
+          }
+        },
+        "occasion": "DELIVERY",
+        "refunds": []
+      }
+    },
+    {
+      "cursor": "IjJlYzQwOTUzLTJiYzgtNDEyMS05MzA2LTI0MjhmOTAyMzMzNCI=",
+      "node": {
+        "__typename": "CustomerOrder",
+        "orderId": "2ec40953-2bc8-4121-9306-2428f9023334",
+        "orderNumber": "482892078",
+        "orderTime": "2026-01-01T21:23:01.176Z",
+        "orderType": "ECOMMERCE",
+        "status": "CLOSED",
+        "total": { "amount": 282, "currencyCode": "USD" },
+        "lineItems": [
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 1,
+            "name": "Avocado Ranch Crispy Chicken Soft Taco",
+            "lineItemId": "16bbb1c0-cd09-47d5-86de-b9bc4d7ff658",
+            "orderConfiguredProduct": {
+              "name": "Avocado Ranch Crispy Chicken Soft Taco",
+              "orderProduct": {
+                "productCode": "29015",
+                "primaryImage": {
+                  "alt": "Avocado Ranch Crispy Chicken Soft Taco",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/29015_avocado_ranch_crispy_chicken_taco_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "29015",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Avocado Ranch Crispy Chicken Soft Taco",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/29015_avocado_ranch_crispy_chicken_taco_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderProductLineItem",
+            "quantity": 8,
+            "name": "Fire Sauce Packet",
+            "lineItemId": "94703582-3ee8-42ae-a2c7-4309dbbb81d7",
+            "orderConfiguredProduct": {
+              "name": "Fire Sauce Packet",
+              "orderProduct": {
+                "productCode": "22759",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              },
+              "orderVariant": {
+                "variantCode": "22759",
+                "name": "",
+                "primaryImage": {
+                  "alt": "Fire Sauce Packet",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/22759_fire_sauce_packet_640x650.jpg"
+                }
+              }
+            }
+          },
+          {
+            "__typename": "OrderBundleLineItem",
+            "quantity": 1,
+            "name": "Build Your Own Luxe Cravings Box",
+            "lineItemId": "b98f7621-6d82-4558-a704-e1036b8c1288",
+            "orderConfiguredBundle": {
+              "orderBundle": {
+                "bundleCode": "23551",
+                "name": "Build Your Own Luxe Cravings Box",
+                "primaryImage": {
+                  "alt": "Build Your Own Luxe Cravings Box",
+                  "key": "640x650",
+                  "primary": true,
+                  "url": "https://www.tacobell.com/images/23550_build_your_own_luxe_cravings_box_640x650.jpg"
+                }
+              },
+              "orderConfiguredChoices": [
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Cheese Quesadilla",
+                    "orderProduct": {
+                      "productCode": "22320",
+                      "primaryImage": {
+                        "alt": "Cheese Quesadilla",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22320",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Cheese Quesadilla",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22320_cheese_quesadilla_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Soft Taco",
+                    "orderProduct": {
+                      "productCode": "22110",
+                      "primaryImage": {
+                        "alt": "Soft Taco",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22110",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Soft Taco",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22110_soft_taco_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "Chips and Nacho Cheese Sauce",
+                    "orderProduct": {
+                      "productCode": "22500",
+                      "primaryImage": {
+                        "alt": "Chips and Nacho Cheese Sauce",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "22500",
+                      "name": "",
+                      "primaryImage": {
+                        "alt": "Chips and Nacho Cheese Sauce",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/22500_chips_and_nacho_cheese_sauce_640x650.jpg",
+                        "primary": true
+                      }
+                    }
+                  }
+                },
+                {
+                  "orderConfiguredProduct": {
+                    "name": "MTN DEW® Baja Blast®",
+                    "orderProduct": {
+                      "productCode": "1027Main",
+                      "primaryImage": {
+                        "alt": "MTN DEW® Baja Blast®",
+                        "key": "640x650",
+                        "url": "https://www.tacobell.com/images/1027_mountain_dew_baja_blast_640x650.jpg",
+                        "primary": true
+                      }
+                    },
+                    "orderVariant": {
+                      "variantCode": "1026",
+                      "name": "Medium MTN DEW® Baja Blast®",
+                      "primaryImage": {
+                        "url": "https://www.tacobell.com/images/1027_mountain_dew_baja_blast_640x650.jpg",
+                        "alt": "Medium MTN DEW® Baja Blast®",
+                        "primary": true
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "inStoreOrderId": "978345",
+        "orderStore": {
+          "storeNumber": "004445",
+          "timezone": "America/Los_Angeles",
+          "autoCheckIn": false,
+          "address": {
+            "address1": "774 S Main St",
+            "address2": null,
+            "city": "Milpitas",
+            "countryCode": "US",
+            "phone": "+14082633274",
+            "postalCode": "95035",
+            "state": "CA"
+          }
+        },
+        "occasion": "DRIVE_THRU",
+        "refunds": []
+      }
+    }
+  ],
+  "pageInfo": { "hasNextPage": true, "hasPreviousPage": true }
+}
