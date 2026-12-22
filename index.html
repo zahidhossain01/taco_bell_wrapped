@@ -8,11 +8,19 @@
     .order { border: 1px solid #999; padding: 8px; margin-bottom: 10px; }
     table { border-collapse: collapse; }
     td, th { border: 1px solid #ccc; padding: 2px 8px; text-align: left; }
+    #heatmap { overflow-x: auto; }
+    #heatmap table { border-collapse: separate; }
+    #heatmap td { width: 14px; height: 14px; padding: 0; border: 1px solid white; }
+    #heatmap th { border: none; font-weight: normal; font-size: 12px; padding: 0 6px 0 0; }
   </style>
 </head>
 <body>
   <h1>Taco Bell Orders</h1>
   <p id="status">Loading...</p>
+
+  <h2>Order heatmap</h2>
+  <p>Orders per day (rows = day of week, columns = weeks, darker = more orders)</p>
+  <div id="heatmap"></div>
 
   <h2>Statistics</h2>
   <div id="stats"></div>
@@ -23,7 +31,7 @@
   <script>
     // Data: 2026_orders_normalized.json  (schema: schema/normalized.schema.json)
     // Fields used:
-    //   orders[].orderId, orderTime (ISO with tz offset)
+    //   orders[].orderId, orderTime (ISO with tz offset; first 10 chars = local date)
     //   orders[].total.cents
     //   orders[].store.storeNumber, store.address.{address1,city,state}
     //   orders[].loyalty.{earned,burned}   (loyalty may be null)
@@ -57,6 +65,47 @@
 
     function storeText(s) {
       return "#" + s.storeNumber + ", " + s.address.address1 + ", " + s.address.city + ", " + s.address.state;
+    }
+
+    // GitHub-style grid like 2025/stats.py: rows = Mon..Sun, columns = weeks
+    function showHeatmap(orders) {
+      if (orders.length === 0) return;
+
+      // orders per local day (orderTime starts with the store-local date)
+      var perDay = {};
+      orders.forEach(function (o) {
+        var d = o.orderTime.slice(0, 10);
+        perDay[d] = (perDay[d] || 0) + 1;
+      });
+
+      var days = Object.keys(perDay).sort();
+      var DAY_MS = 24 * 60 * 60 * 1000;
+      var start = Date.parse(days[0] + "T00:00:00Z");
+      var end = Date.parse(days[days.length - 1] + "T00:00:00Z");
+      var startWeekday = (new Date(start).getUTCDay() + 6) % 7; // Mon = 0
+      var numDays = Math.round((end - start) / DAY_MS) + 1;
+      var numWeeks = Math.ceil((numDays + startWeekday) / 7);
+
+      var names = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
+      var colors = ["#ebedf0", "#9be9a8", "#40c463", "#30a14e", "#216e39"]; // 0, 1, 2, 3, 4+ orders
+
+      var html = "<table>";
+      for (var row = 0; row < 7; row++) {
+        html += "<tr><th>" + names[row] + "</th>";
+        for (var week = 0; week < numWeeks; week++) {
+          var i = week * 7 + row - startWeekday; // days since the first day
+          if (i < 0 || i >= numDays) {
+            html += "<td></td>";
+            continue;
+          }
+          var date = new Date(start + i * DAY_MS).toISOString().slice(0, 10);
+          var n = perDay[date] || 0;
+          html += '<td style="background:' + colors[Math.min(n, 4)] + '" title="' + date + ": " + n + ' order(s)"></td>';
+        }
+        html += "</tr>";
+      }
+      html += "</table>";
+      document.getElementById("heatmap").innerHTML = html;
     }
 
     function showOrders(orders) {
@@ -138,10 +187,12 @@
     fetch("2026_orders_normalized.json")
       .then(function (resp) { return resp.json(); })
       .then(function (data) {
-        var orders = data.orders;
+        // only keep 2026 orders (orderTime starts with the store-local date)
+        var orders = data.orders.filter(function (o) { return o.orderTime.startsWith("2026"); });
         // newest first
         orders.sort(function (a, b) { return new Date(b.orderTime) - new Date(a.orderTime); });
         document.getElementById("status").textContent = orders.length + " orders loaded";
+        showHeatmap(orders);
         showStats(orders);
         showOrders(orders);
       })
