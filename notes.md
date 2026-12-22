@@ -113,3 +113,11 @@ thanks AI....:
 - `normalize.py` writes `2026_orders_normalized.json`. `orderTime` is converted to the store's timezone and written as ISO 8601 with the offset, e.g. `2026-12-19T19:43:41.940000-08:00`. The UTC instant is kept as `orderTimeUtc`. Store info is kept in full (address, phone, timezone). Totals are given in both cents and dollars, and image blocks are dropped from line items.
 
 To run them: `pip install pydantic genson tzdata`, then `python validate_orders.py`, `python normalize.py` and `python schema/infer_schema.py`. Run the validator first. Its output will show how well the models match your data.
+
+
+
+Wrote 59 orders to 2026_orders_normalized.json
+Newest: 2026-12-19T19:43:41.940000-08:00
+Oldest: 2025-12-26T17:58:58.690000-08:00
+
+Inferred schema from 59 orders -> schema\orders.schema.json
