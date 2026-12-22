@@ -3,3 +3,4 @@ venv/
 session.cookies.pkl
 session.cookies.json
 .acccheckpointignore
+__pycache__/

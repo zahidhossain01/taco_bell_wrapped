@@ -104,3 +104,12 @@ tried some extra header stuff with curl_cffi, but am giving up for now
 ---------------------------------------
 
 just captured the data from devtools myself, will focus on parsing it
+
+thanks AI....:
+
+- `schema/infer_schema.py` uses `genson` to infer a JSON Schema from the merged file and writes `schema/orders.schema.json`.
+- `models.py` holds Pydantic models for an order: money, loyalty, store with its address, and line items. Line items are a union that Pydantic tells apart by `__typename` (product or bundle). The models reject unknown fields on purpose, so any field I missed shows up as an error. I only saw part of the file, so some failures are likely on the first run. Switch `extra="forbid"` to `"ignore"` in `BASE_CONFIG` to be lenient.
+- `validate_orders.py` checks every order against the models. It prints each failure with the order id and field path, plus the most common problems.
+- `normalize.py` writes `2026_orders_normalized.json`. `orderTime` is converted to the store's timezone and written as ISO 8601 with the offset, e.g. `2026-12-19T19:43:41.940000-08:00`. The UTC instant is kept as `orderTimeUtc`. Store info is kept in full (address, phone, timezone). Totals are given in both cents and dollars, and image blocks are dropped from line items.
+
+To run them: `pip install pydantic genson tzdata`, then `python validate_orders.py`, `python normalize.py` and `python schema/infer_schema.py`. Run the validator first. Its output will show how well the models match your data.
