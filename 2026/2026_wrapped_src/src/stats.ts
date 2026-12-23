@@ -68,7 +68,7 @@ export interface Stats {
     sources: Count[]
     bestOrder: Order
   }
-  cumulative: { date: string; total: number }[]
+  cumulative: { t: number; date: string; total: number }[] // t = UTC midnight ms (numeric x axis)
 }
 
 // ---- date helpers (all dates are 'YYYY-MM-DD' strings in store-local time) ----
@@ -156,7 +156,9 @@ export function computeStats(orders: Order[]): Stats {
   const bundles = new Map<string, number>()
   const sources = new Map<string, number>()
   const stores = new Map<string, StoreStat>()
-  const cumulative: { date: string; total: number }[] = []
+  const cumulative: { t: number; date: string; total: number }[] = [
+    { t: Date.parse(YEAR + '-01-01T00:00:00Z'), date: YEAR + '-01-01', total: 0 },
+  ]
   const images = new Map<string, string>() // product name -> image url
   const bundleImages = new Map<string, string>() // bundle name -> image url
 
@@ -188,7 +190,7 @@ export function computeStats(orders: Order[]): Stats {
     hours[hour].orders += 1
     if (hour >= 22 || hour < 4) lateNight += 1
 
-    cumulative.push({ date, total: totalCents / 100 })
+    cumulative.push({ t: Date.parse(date + 'T00:00:00Z'), date, total: totalCents / 100 })
     if (o.total.cents > biggest.total.cents) biggest = o
 
     const st = stores.get(o.store.storeNumber) ?? { store: o.store, orders: 0, cents: 0 }
